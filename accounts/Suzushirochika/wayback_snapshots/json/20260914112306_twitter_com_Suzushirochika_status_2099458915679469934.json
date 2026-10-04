@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2099458904023523328"
+      ]
+    },
+    "author_id": "1253292430792839174",
+    "conversation_id": "2099458915679469934",
+    "created_at": "2026-09-14T11:23:06.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-14T12:23:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099458915679469934"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oDzMOOCoHx",
+          "end": 28,
+          "expanded_url": "https://x.com/Suzushirochika/status/2099458915679469934/video/1",
+          "media_key": "13_2099458904023523328",
+          "start": 5,
+          "url": "https://t.co/oDzMOOCoHx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099458915679469934",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2099458904023523328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "谁家小孩 https://t.co/oDzMOOCoHx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3200,
+        "height": 960,
+        "media_key": "13_2099458904023523328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2099458904023523328/img/gFweo8BRdA-RDqh-.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099458904023523328/vid/avc1/320x568/n7-U3x_kAwDaPBBh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099458904023523328/vid/avc1/480x852/-hZYEebkTs4qAMz7.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099458904023523328/vid/avc1/540x960/A9yc4SYM-_4seqgM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2099458904023523328/pl/yryA3PiWMkU52dbV.m3u8"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2099458904023523328"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "conversation_id": "2099458915679469934",
+        "created_at": "2026-09-14T11:23:06.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T12:23:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099458915679469934"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oDzMOOCoHx",
+              "end": 28,
+              "expanded_url": "https://x.com/Suzushirochika/status/2099458915679469934/video/1",
+              "media_key": "13_2099458904023523328",
+              "start": 5,
+              "url": "https://t.co/oDzMOOCoHx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099458915679469934",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2099458904023523328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁家小孩 https://t.co/oDzMOOCoHx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099458915679469934",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1783686049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15122,
+          "following_count": 756,
+          "like_count": 90132,
+          "listed_count": 14,
+          "media_count": 969,
+          "tweet_count": 18311
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

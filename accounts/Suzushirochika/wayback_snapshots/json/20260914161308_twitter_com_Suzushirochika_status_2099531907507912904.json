@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2099495850439512299",
+    "created_at": "2026-09-14T16:13:08.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-14T17:13:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099531907507912904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1846550733413548032",
+          "start": 0,
+          "username": "HifumiAjit2020"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099531907507912904",
+    "in_reply_to_user_id": "1846550733413548032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099495850439512299",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HifumiAjit2020 神人"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2099495714183335936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSLoOntaUAAKnOR.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2099495850439512299",
+        "created_at": "2026-09-14T16:13:08.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T17:13:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099531907507912904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1846550733413548032",
+              "start": 0,
+              "username": "HifumiAjit2020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099531907507912904",
+        "in_reply_to_user_id": "1846550733413548032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099495850439512299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HifumiAjit2020 神人"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099495714183335936"
+          ]
+        },
+        "author_id": "1846550733413548032",
+        "conversation_id": "2099495850439512299",
+        "created_at": "2026-09-14T13:49:52.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T14:49:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099495850439512299"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LJ1tT8bb9N",
+              "end": 30,
+              "expanded_url": "https://x.com/HifumiAjit2020/status/2099495850439512299/photo/1",
+              "media_key": "3_2099495714183335936",
+              "start": 7,
+              "url": "https://t.co/LJ1tT8bb9N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099495850439512299",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099495714183335936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 646,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好吧，你赢了 https://t.co/LJ1tT8bb9N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099531907507912904",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1783686049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15124,
+          "following_count": 756,
+          "like_count": 90152,
+          "listed_count": 14,
+          "media_count": 969,
+          "tweet_count": 18312
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T13:56:46.000Z",
+        "description": "男孩子颜值一般.广州. 当朋友圈发了会时不  时看私信\n 爱好：jdm acg cosplay.\n Dream car  Lancer evolution x\n 欢迎同好扩列🐧：1480515684（备注说来意）\n喜欢玩 : War Thunder. Left 4 Dead2\nFORZ AHORIZON6 .暗区突围",
+        "id": "1846550733413548032",
+        "is_identity_verified": false,
+        "location": "安东星",
+        "most_recent_tweet_id": "2099496160616759305",
+        "name": "橙子味橙汁",
+        "pinned_tweet_id": "2099068356775092685",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846550733413548032/1743524113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091894089168130049/_-grv2H7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1055,
+          "following_count": 408,
+          "like_count": 826,
+          "listed_count": 6,
+          "media_count": 28,
+          "tweet_count": 102
+        },
+        "url": "",
+        "username": "HifumiAjit2020",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

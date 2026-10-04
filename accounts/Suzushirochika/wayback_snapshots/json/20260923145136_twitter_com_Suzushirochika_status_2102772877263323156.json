@@ -1,0 +1,177 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2102726768134439104",
+    "created_at": "2026-09-23T14:51:36.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T15:51:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102772877263323156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2035361772828565504",
+          "start": 0,
+          "username": "Neeeeekodayo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102772877263323156",
+    "in_reply_to_user_id": "2035361772828565504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102768551648207318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Neeeeekodayo ✝超絶最かわ✝"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2102768551648207318].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2102768551648207318",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2102768551648207318"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2102726768134439104",
+        "created_at": "2026-09-23T14:51:36.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T15:51:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102772877263323156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2035361772828565504",
+              "start": 0,
+              "username": "Neeeeekodayo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102772877263323156",
+        "in_reply_to_user_id": "2035361772828565504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102768551648207318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Neeeeekodayo ✝超絶最かわ✝"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102772877263323156",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15294,
+          "following_count": 755,
+          "like_count": 91063,
+          "listed_count": 13,
+          "media_count": 974,
+          "tweet_count": 18391
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T14:24:50.000Z",
+        "description": "不认识的直接拉黑",
+        "id": "2035361772828565504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100263464505913779",
+        "name": "nekooo",
+        "pinned_tweet_id": "2038812396752707906",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035361772828565504/1789484944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099877646138322944/eBC8ozYu_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 33,
+          "like_count": 399,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 108
+        },
+        "url": "",
+        "username": "Neeeeekodayo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

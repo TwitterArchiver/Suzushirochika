@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2103391454068625654",
+    "created_at": "2026-09-25T15:35:27.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T16:35:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103508691165102455"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1812404792507105280",
+          "start": 0,
+          "username": "TrudyXChang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103508691165102455",
+    "in_reply_to_user_id": "1812404792507105280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103505487081975813",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TrudyXChang 我要优质大安卓"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 761,
+        "media_key": "3_2103505478299074560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTEnFnEawAAdfav.jpg",
+        "width": 723
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2103391454068625654",
+        "created_at": "2026-09-25T15:35:27.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T16:35:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103508691165102455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1812404792507105280",
+              "start": 0,
+              "username": "TrudyXChang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103508691165102455",
+        "in_reply_to_user_id": "1812404792507105280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103505487081975813",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TrudyXChang 我要优质大安卓"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103505478299074560"
+          ]
+        },
+        "author_id": "1812404792507105280",
+        "conversation_id": "2103391454068625654",
+        "created_at": "2026-09-25T15:22:44.000Z",
+        "display_text_range": [
+          16,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T16:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103505487081975813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9g8VI5NuJH",
+              "end": 56,
+              "expanded_url": "https://x.com/TrudyXChang/status/2103505487081975813/photo/1",
+              "media_key": "3_2103505478299074560",
+              "start": 33,
+              "url": "https://t.co/9g8VI5NuJH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103505487081975813",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103505478299074560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103391454068625654",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 不知道说什么于是放一个优质大苹果 https://t.co/9g8VI5NuJH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103508691165102455",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15287,
+          "following_count": 758,
+          "like_count": 91317,
+          "listed_count": 14,
+          "media_count": 976,
+          "tweet_count": 18411
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T08:32:47.000Z",
+        "description": "祝看到这句话的人永远开心永远有人爱你 | 大铁棍子医院精神科张夕照副主任医师 | Forget who I was. | 男的 | 懂点技术但不多 | 赛博精神病科医生会梦到虚拟年上温柔系可爱善解人意的大姐姐吗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/trudyxchang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/trudyxchang",
+                "start": 0,
+                "url": "https://t.co/0RMZb8wE0B"
+              }
+            ]
+          }
+        },
+        "id": "1812404792507105280",
+        "is_identity_verified": false,
+        "location": "Tianjin/Kaohsiung",
+        "most_recent_tweet_id": "2103505487081975813",
+        "name": "Psy. 张安然 Trudy Chang",
+        "pinned_tweet_id": "1890121502332448791",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812404792507105280/1781792072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096975978992136192/22dj3_9T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 1245,
+          "like_count": 51596,
+          "listed_count": 0,
+          "media_count": 1155,
+          "tweet_count": 5198
+        },
+        "url": "https://t.co/0RMZb8wE0B",
+        "username": "TrudyXChang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

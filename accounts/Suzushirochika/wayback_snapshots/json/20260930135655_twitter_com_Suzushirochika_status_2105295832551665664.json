@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2105050465788629233",
+    "created_at": "2026-09-30T13:56:55.000Z",
+    "display_text_range": [
+      9,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T14:56:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105295832551665664"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2050276668066111488",
+          "start": 0,
+          "username": "reb__xi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105295832551665664",
+    "in_reply_to_user_id": "2050276668066111488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105050465788629233",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@reb__xi 因为之前要去北一路万达打舞萌，每天骑车都能看到这个医院。有点怀念…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105050460734488576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTakPbJaAAANRq2.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2105050465788629233",
+        "created_at": "2026-09-30T13:56:55.000Z",
+        "display_text_range": [
+          9,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T14:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105295832551665664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2050276668066111488",
+              "start": 0,
+              "username": "reb__xi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105295832551665664",
+        "in_reply_to_user_id": "2050276668066111488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105050465788629233",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@reb__xi 因为之前要去北一路万达打舞萌，每天骑车都能看到这个医院。有点怀念…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105050460734488576"
+          ]
+        },
+        "author_id": "2050276668066111488",
+        "conversation_id": "2105050465788629233",
+        "created_at": "2026-09-29T21:41:55.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T22:41:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105050465788629233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qKyUCuDHX5",
+              "end": 39,
+              "expanded_url": "https://x.com/reb__xi/status/2105050465788629233/photo/1",
+              "media_key": "3_2105050460734488576",
+              "start": 16,
+              "url": "https://t.co/qKyUCuDHX5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105050465788629233",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105050460734488576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 188,
+          "impression_count": 96213,
+          "like_count": 2573,
+          "quote_count": 30,
+          "reply_count": 69,
+          "retweet_count": 199
+        },
+        "reply_settings": "everyone",
+        "text": "中国の病院のこの独特な外観好き https://t.co/qKyUCuDHX5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105295832551665664",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15315,
+          "following_count": 758,
+          "like_count": 91965,
+          "listed_count": 14,
+          "media_count": 979,
+          "tweet_count": 18487
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-01T18:11:08.000Z",
+        "description": "中国オタク🇨🇳言語学専攻の大学生です🇯🇵\n好きなこと：電車で占星術の本を読む、深夜に音楽を聴きながら漢詩を書く",
+        "id": "2050276668066111488",
+        "is_identity_verified": false,
+        "location": "INFPです🦖",
+        "most_recent_tweet_id": "2105295671544963324",
+        "name": "稍后再看",
+        "pinned_tweet_id": "2099826673403535629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050276668066111488/1790015167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078500683813388288/CSsFQMif_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2486,
+          "following_count": 916,
+          "like_count": 28901,
+          "listed_count": 5,
+          "media_count": 240,
+          "tweet_count": 1068
+        },
+        "url": "",
+        "username": "reb__xi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

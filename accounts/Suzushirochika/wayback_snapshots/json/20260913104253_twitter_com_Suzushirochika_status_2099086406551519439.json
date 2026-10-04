@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2098997504104939854",
+    "created_at": "2026-09-13T10:42:53.000Z",
+    "display_text_range": [
+      10,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T11:42:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099086406551519439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099086406551519439",
+    "in_reply_to_user_id": "1454495858083307521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098997504104939854",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab 我也 而且会冒冷汗和胃痉挛 吞咽口水"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2098997504104939854",
+        "created_at": "2026-09-13T10:42:53.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T11:42:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099086406551519439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099086406551519439",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098997504104939854",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab 我也 而且会冒冷汗和胃痉挛 吞咽口水"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1454495858083307521",
+        "conversation_id": "2098997504104939854",
+        "created_at": "2026-09-13T04:49:37.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T05:49:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098997504104939854"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2098997504104939854",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有时候专注地做一件事之后就会特别恶心反胃，几乎不能用嘴呼吸，而且唾液特别多。\n不知道有没有人有类似的情况。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099086406551519439",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1783686049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15112,
+          "following_count": 755,
+          "like_count": 90008,
+          "listed_count": 14,
+          "media_count": 968,
+          "tweet_count": 18305
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "死者为大 你让让我",
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098997504104939854",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "1725501708992979177",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1290,
+          "following_count": 876,
+          "like_count": 26871,
+          "listed_count": 4,
+          "media_count": 239,
+          "tweet_count": 4469
+        },
+        "url": "",
+        "username": "BBY16lab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

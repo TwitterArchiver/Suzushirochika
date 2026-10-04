@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2095911996214661579",
+    "created_at": "2026-09-25T13:40:55.000Z",
+    "display_text_range": [
+      11,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T14:40:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103479866914132203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1428246241822052353",
+          "start": 0,
+          "username": "User_Muyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103479866914132203",
+    "in_reply_to_user_id": "1428246241822052353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103475904429400386",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@User_Muyu 之前我还是玩了星露谷才知道草莓是春天的（×"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2095911996214661579",
+        "created_at": "2026-09-25T13:40:55.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T14:40:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103479866914132203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1428246241822052353",
+              "start": 0,
+              "username": "User_Muyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103479866914132203",
+        "in_reply_to_user_id": "1428246241822052353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103475904429400386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@User_Muyu 之前我还是玩了星露谷才知道草莓是春天的（×"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1428246241822052353",
+        "conversation_id": "2095911996214661579",
+        "created_at": "2026-09-25T13:25:10.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T14:25:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103475904429400386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103475904429400386",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095911996214661579",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 春天吃，北京要是贵来我家吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103479866914132203",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15288,
+          "following_count": 758,
+          "like_count": 91286,
+          "listed_count": 14,
+          "media_count": 976,
+          "tweet_count": 18408
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-19T06:43:46.000Z",
+        "description": "已不再年轻",
+        "id": "1428246241822052353",
+        "is_identity_verified": false,
+        "location": "MIRAGE",
+        "most_recent_tweet_id": "2103476085857882317",
+        "name": "暮雨",
+        "pinned_tweet_id": "1525141676083122176",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1428246241822052353/1657813114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018258679204884481/dr8ShHuM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 118,
+          "like_count": 5153,
+          "listed_count": 2,
+          "media_count": 111,
+          "tweet_count": 422
+        },
+        "url": "",
+        "username": "User_Muyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

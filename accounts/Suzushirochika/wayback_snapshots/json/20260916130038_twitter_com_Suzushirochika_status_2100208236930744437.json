@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2099889738207638013",
+    "created_at": "2026-09-16T13:00:38.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T14:00:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100208236930744437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2066636363336953856",
+          "start": 0,
+          "username": "Shiro07ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100208236930744437",
+    "in_reply_to_user_id": "2066636363336953856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099889738207638013",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shiro07ovo 卖肾了pr就不能排出体外了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2099889725763112960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSROlHOaUAA81Oj.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2099889738207638013",
+        "created_at": "2026-09-16T13:00:38.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T14:00:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100208236930744437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2066636363336953856",
+              "start": 0,
+              "username": "Shiro07ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100208236930744437",
+        "in_reply_to_user_id": "2066636363336953856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099889738207638013",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shiro07ovo 卖肾了pr就不能排出体外了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099889725763112960"
+          ]
+        },
+        "author_id": "2066636363336953856",
+        "conversation_id": "2099889738207638013",
+        "created_at": "2026-09-15T15:55:02.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-15T16:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099889738207638013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JEB0KiV1Gs",
+              "end": 111,
+              "expanded_url": "https://x.com/Shiro07ovo/status/2099889738207638013/photo/1",
+              "media_key": "3_2099889725763112960",
+              "start": 88,
+              "url": "https://t.co/JEB0KiV1Gs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099889738207638013",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099889725763112960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2522,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "3000mgpr我已飞升啊啊啊，有pr吃超级无敌幸福呀…现在手里还有72000mg的存货，才不要戒o，戒o了人生还有什么意义…就算卖逼卖肾卖平板当福利姬我也要孝敬pr大人。。 https://t.co/JEB0KiV1Gs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100208236930744437",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1783686049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15130,
+          "following_count": 755,
+          "like_count": 90300,
+          "listed_count": 14,
+          "media_count": 970,
+          "tweet_count": 18326
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:39:06.000Z",
+        "description": "情感空虚 表演型人格 重抑重焦\n泛性恋 sub 克苏鲁 分舌 穿刺 切割 coser\n不出任何物质 可以交友一起挂壁但要过🚪",
+        "id": "2066636363336953856",
+        "is_identity_verified": false,
+        "location": "🚪188",
+        "most_recent_tweet_id": "2099889738207638013",
+        "name": "你說的拯救世界也包括我嗎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066636363336953856/1781559693",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087805105353703425/lbal9FOx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1475,
+          "following_count": 14,
+          "like_count": 14,
+          "listed_count": 4,
+          "media_count": 14,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "Shiro07ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

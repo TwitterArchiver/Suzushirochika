@@ -1,0 +1,158 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103047173726523392"
+      ]
+    },
+    "author_id": "1253292430792839174",
+    "conversation_id": "2103047180651241760",
+    "created_at": "2026-09-24T09:01:35.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T10:01:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103047180651241760"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hZsrG3hr7Q",
+          "end": 156,
+          "expanded_url": "https://x.com/Suzushirochika/status/2103047180651241760/photo/1",
+          "media_key": "3_2103047173726523392",
+          "start": 133,
+          "url": "https://t.co/hZsrG3hr7Q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103047180651241760",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2103047173726523392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "真冬……你一直都在看这种视频吗？真冬怎么会做出这种事呢，真是让我伤心，都是受了那孩子的影响吧？真冬…不是吗？对不起…我总是跟你唠叨那么多，你想做的事我也不让你做。我真是一个严厉的人啊……但是…这都是为了真冬好哦，为了让真冬拥有幸福的未来……所以手机还是先交给妈妈吧 https://t.co/hZsrG3hr7Q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2103047173726523392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS-GQxfb0AAw-dQ.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103047173726523392"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "conversation_id": "2103047180651241760",
+        "created_at": "2026-09-24T09:01:35.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T10:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103047180651241760"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hZsrG3hr7Q",
+              "end": 156,
+              "expanded_url": "https://x.com/Suzushirochika/status/2103047180651241760/photo/1",
+              "media_key": "3_2103047173726523392",
+              "start": 133,
+              "url": "https://t.co/hZsrG3hr7Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103047180651241760",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103047173726523392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真冬……你一直都在看这种视频吗？真冬怎么会做出这种事呢，真是让我伤心，都是受了那孩子的影响吧？真冬…不是吗？对不起…我总是跟你唠叨那么多，你想做的事我也不让你做。我真是一个严厉的人啊……但是…这都是为了真冬好哦，为了让真冬拥有幸福的未来……所以手机还是先交给妈妈吧 https://t.co/hZsrG3hr7Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103047180651241760",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15291,
+          "following_count": 756,
+          "like_count": 91118,
+          "listed_count": 14,
+          "media_count": 975,
+          "tweet_count": 18393
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

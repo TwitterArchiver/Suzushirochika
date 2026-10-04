@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2100103261210730672",
+    "created_at": "2026-09-16T14:21:45.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T15:21:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100228649433862276"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1838203519863508992",
+          "start": 0,
+          "username": "Aaqian07"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100228649433862276",
+    "in_reply_to_user_id": "1838203519863508992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100103261210730672",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aaqian07 要自选复刻了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1001,
+        "media_key": "3_2100103254663471104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSUQyIXboAAHF86.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2100103261210730672",
+        "created_at": "2026-09-16T14:21:45.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T15:21:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100228649433862276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1838203519863508992",
+              "start": 0,
+              "username": "Aaqian07"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100228649433862276",
+        "in_reply_to_user_id": "1838203519863508992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100103261210730672",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aaqian07 要自选复刻了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100103254663471104"
+          ]
+        },
+        "author_id": "1838203519863508992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2100103261210730672",
+        "created_at": "2026-09-16T06:03:30.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T07:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100103261210730672"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QzwtXu7uBU",
+              "end": 25,
+              "expanded_url": "https://x.com/Aaqian07/status/2100103261210730672/photo/1",
+              "media_key": "3_2100103254663471104",
+              "start": 2,
+              "url": "https://t.co/QzwtXu7uBU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100103261210730672",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100103254663471104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1430,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哦 https://t.co/QzwtXu7uBU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100228649433862276",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1783686049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15131,
+          "following_count": 755,
+          "like_count": 90347,
+          "listed_count": 14,
+          "media_count": 971,
+          "tweet_count": 18333
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-23T13:07:42.000Z",
+        "description": "发点喜欢的\n成分复杂 私信挑着回\n扩列88 没福利 脑残滚",
+        "id": "1838203519863508992",
+        "is_identity_verified": false,
+        "location": "114514m",
+        "most_recent_tweet_id": "2100218099366810109",
+        "name": "很任性",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838203519863508992/1775551456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099097459146539008/eqG9Zesy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 59,
+          "like_count": 1244,
+          "listed_count": 5,
+          "media_count": 174,
+          "tweet_count": 1200
+        },
+        "url": "",
+        "username": "Aaqian07",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2100445151420408074",
+    "created_at": "2026-09-17T06:06:13.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T07:06:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100466332705890784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1276688173750317056",
+          "start": 0,
+          "username": "cyousei6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100466332705890784",
+    "in_reply_to_user_id": "1276688173750317056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100445151420408074",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cyousei6 一生、バンドしてくれる？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2100445151420408074",
+        "created_at": "2026-09-17T06:06:13.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T07:06:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100466332705890784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1276688173750317056",
+              "start": 0,
+              "username": "cyousei6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100466332705890784",
+        "in_reply_to_user_id": "1276688173750317056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100445151420408074",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cyousei6 一生、バンドしてくれる？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1276688173750317056",
+        "conversation_id": "2100445151420408074",
+        "created_at": "2026-09-17T04:42:03.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T05:42:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100445151420408074"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2100445151420408074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1156,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚才遇见一个韩国人想问我哪里可以买得到大号的创可贴\n好消息：他日韩英三语\n坏消息：我不知道创可贴的片假名\n最后用我整天骂的Gemini解决了，虽然它大部分时候就是弱智，但是这次它准确识别出来了创可贴，而不是其他翻译软件显示的“乐队”\n是的，翻译软件跟我说他要找大的乐队😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100466332705890784",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15134,
+          "following_count": 756,
+          "like_count": 90471,
+          "listed_count": 14,
+          "media_count": 972,
+          "tweet_count": 18347
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-27T01:26:08.000Z",
+        "description": "日本大阪在住🇯🇵\n非中介，拒绝闲聊❌",
+        "id": "1276688173750317056",
+        "is_identity_verified": false,
+        "location": "大阪",
+        "most_recent_tweet_id": "2100464554971148498",
+        "name": "かがり",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1276688173750317056/1703401120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1738816393255227392/Pdk1HP0M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7158,
+          "following_count": 237,
+          "like_count": 28721,
+          "listed_count": 28,
+          "media_count": 2096,
+          "tweet_count": 16236
+        },
+        "url": "",
+        "username": "cyousei6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

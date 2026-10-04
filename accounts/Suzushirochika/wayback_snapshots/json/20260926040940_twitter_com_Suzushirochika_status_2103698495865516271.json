@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2103460924590035088",
+    "created_at": "2026-09-26T04:09:40.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T05:09:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103698495865516271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2033010472094674946",
+          "start": 0,
+          "username": "azuk1_2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103698495865516271",
+    "in_reply_to_user_id": "2033010472094674946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103460924590035088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@azuk1_2 ！是这样嘛…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2103460924590035088",
+        "created_at": "2026-09-26T04:09:40.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T05:09:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103698495865516271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2033010472094674946",
+              "start": 0,
+              "username": "azuk1_2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103698495865516271",
+        "in_reply_to_user_id": "2033010472094674946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103460924590035088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@azuk1_2 ！是这样嘛…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033010472094674946",
+        "conversation_id": "2103460924590035088",
+        "created_at": "2026-09-25T12:25:39.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T13:25:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103460924590035088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2103460924590035088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1637,
+          "impression_count": 1054154,
+          "like_count": 11465,
+          "quote_count": 812,
+          "reply_count": 38,
+          "retweet_count": 347
+        },
+        "reply_settings": "everyone",
+        "text": "「！」とか「…」を多用する、\"悪いインターネット\"に染まってないんだなと感じさせる女の子のツイートって全部可愛いから実際の見た目も可愛いんだろうなと思って普通に好きになっちゃう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103698495865516271",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15289,
+          "following_count": 758,
+          "like_count": 91392,
+          "listed_count": 14,
+          "media_count": 976,
+          "tweet_count": 18415
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T02:42:50.000Z",
+        "description": "",
+        "id": "2033010472094674946",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103604593020338396",
+        "name": "小豆2",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049123588511584256/amdCcuY4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 452,
+          "following_count": 203,
+          "like_count": 21838,
+          "listed_count": 2,
+          "media_count": 64,
+          "tweet_count": 739
+        },
+        "url": "",
+        "username": "azuk1_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

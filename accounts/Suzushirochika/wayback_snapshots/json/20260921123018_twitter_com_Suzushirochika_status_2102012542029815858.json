@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2101969660984045594",
+    "created_at": "2026-09-21T12:30:18.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T13:30:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102012542029815858"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "987866655127752704",
+          "start": 0,
+          "username": "Hoshiumi_Rin321"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102012542029815858",
+    "in_reply_to_user_id": "987866655127752704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101969660984045594",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hoshiumi_Rin321 萌萌!!!"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2101969500195475456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSuyH6vbUAAMUhO.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2101969660984045594",
+        "created_at": "2026-09-21T12:30:18.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T13:30:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102012542029815858"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "987866655127752704",
+              "start": 0,
+              "username": "Hoshiumi_Rin321"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102012542029815858",
+        "in_reply_to_user_id": "987866655127752704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101969660984045594",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hoshiumi_Rin321 萌萌!!!"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101969500195475456"
+          ]
+        },
+        "author_id": "987866655127752704",
+        "conversation_id": "2101969660984045594",
+        "created_at": "2026-09-21T09:39:54.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T10:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101969660984045594"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S2dZoGjRBV",
+              "end": 31,
+              "expanded_url": "https://x.com/Hoshiumi_Rin321/status/2101969660984045594/photo/1",
+              "media_key": "3_2101969500195475456",
+              "start": 8,
+              "url": "https://t.co/S2dZoGjRBV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101969660984045594",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2101969500195475456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 191,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "是天宫心~~~ https://t.co/S2dZoGjRBV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102012542029815858",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15284,
+          "following_count": 755,
+          "like_count": 90787,
+          "listed_count": 15,
+          "media_count": 974,
+          "tweet_count": 18371
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-22T01:32:19.000Z",
+        "description": "She/Her | GAHT for 5yrs | 过期jk | 觉得我可爱的话私聊给我打赏点，我可以买点新衣服拍好看的新图🥺🥺🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rinneko.top",
+                "end": 23,
+                "expanded_url": "http://rinneko.top",
+                "start": 0,
+                "url": "https://t.co/De148o6XPt"
+              }
+            ]
+          }
+        },
+        "id": "987866655127752704",
+        "is_identity_verified": false,
+        "location": "Eden",
+        "most_recent_tweet_id": "2102002668420087833",
+        "name": "Rin🍧🍹",
+        "pinned_tweet_id": "2074769247889449243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/987866655127752704/1774571861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009182311255064576/EjM-b6Sa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5370,
+          "following_count": 2944,
+          "like_count": 59790,
+          "listed_count": 14,
+          "media_count": 99,
+          "tweet_count": 4931
+        },
+        "url": "https://t.co/De148o6XPt",
+        "username": "Hoshiumi_Rin321",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

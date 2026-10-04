@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2103391454068625654",
+    "created_at": "2026-09-28T16:42:09.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T17:42:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104612636612796809"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1446093583119839242",
+          "start": 0,
+          "username": "KiwiKazamaCat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104612636612796809",
+    "in_reply_to_user_id": "1446093583119839242",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104612117118861548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KiwiKazamaCat 摸摸……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2103391454068625654",
+        "created_at": "2026-09-28T16:42:09.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T17:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104612636612796809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1446093583119839242",
+              "start": 0,
+              "username": "KiwiKazamaCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104612636612796809",
+        "in_reply_to_user_id": "1446093583119839242",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104612117118861548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KiwiKazamaCat 摸摸……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1446093583119839242",
+        "conversation_id": "2103391454068625654",
+        "created_at": "2026-09-28T16:40:05.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T17:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104612117118861548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104612117118861548",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103391454068625654",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 我靠，翻别人回复翻到这个吓的我一阵心悸"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104612636612796809",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15299,
+          "following_count": 759,
+          "like_count": 91720,
+          "listed_count": 14,
+          "media_count": 979,
+          "tweet_count": 18450
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-07T12:42:43.000Z",
+        "description": "『生病的她和永不停歇的雨』\n负担解放和救赎永远都不会到来，伤痕只会被时间埋没，如此不合理又只能被埋没忘却！没人会记住她们！...我痛恨自己以及推倒我的一切。\n\n酸素妹妹：@HakaseSanso \n\n为什么...不记得我！...我怎么办，我会怎么想...",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 85,
+                "username": "HakaseSanso"
+              }
+            ]
+          }
+        },
+        "id": "1446093583119839242",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104612117118861548",
+        "name": "🐈KazamaRio🐈",
+        "pinned_tweet_id": "1683068886252666880",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1446093583119839242/1775050147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039334261342498817/wxF3nqNH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1112,
+          "following_count": 611,
+          "like_count": 11102,
+          "listed_count": 9,
+          "media_count": 1559,
+          "tweet_count": 19378
+        },
+        "url": "",
+        "username": "KiwiKazamaCat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

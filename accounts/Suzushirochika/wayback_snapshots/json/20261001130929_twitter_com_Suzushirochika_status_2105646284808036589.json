@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2105636812811358426",
+    "created_at": "2026-10-01T13:09:29.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T14:09:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105646284808036589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1888931930516688896",
+          "start": 0,
+          "username": "abaabaabaaba484"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105646284808036589",
+    "in_reply_to_user_id": "1888931930516688896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105636812811358426",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@abaabaabaaba484 ww呼噜噜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2105636812811358426",
+        "created_at": "2026-10-01T13:09:29.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T14:09:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105646284808036589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1888931930516688896",
+              "start": 0,
+              "username": "abaabaabaaba484"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105646284808036589",
+        "in_reply_to_user_id": "1888931930516688896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105636812811358426",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@abaabaabaaba484 ww呼噜噜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888931930516688896",
+        "conversation_id": "2105636812811358426",
+        "created_at": "2026-10-01T12:31:51.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T13:31:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105636812811358426"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105636812811358426",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 369,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "亚子的“www”其实不是笑的意思，而是更接近于猫子呼噜呼噜声音?\n还有，亚子不线下，不约!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105646284808036589",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15316,
+          "following_count": 759,
+          "like_count": 92169,
+          "listed_count": 14,
+          "media_count": 981,
+          "tweet_count": 18511
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T12:44:10.000Z",
+        "description": "作为一名莫名的顺女，喜欢男娘/贫乳/白丝，喜欢自慰。作为变态，是颜性恋。目前位于河北上高中，所以你看到的亚子总会饥肠辘辘地找男娘自慰。亚子会用亚子自称。所以——亚子是亚子，这里是亚子!\n谨记，亚子183cm啊啊啊啊啊，但是亚子才不想当4i女想当枕头公主啊",
+        "id": "1888931930516688896",
+        "is_identity_verified": false,
+        "location": "CN",
+        "most_recent_tweet_id": "2105636812811358426",
+        "name": "西奈_亚子/hik_nain ra_ki",
+        "pinned_tweet_id": "2105519342616269271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888931930516688896/1787493281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091524505776840704/T0ZEw37t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 49,
+          "like_count": 1384,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 171
+        },
+        "url": "",
+        "username": "abaabaabaaba484",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

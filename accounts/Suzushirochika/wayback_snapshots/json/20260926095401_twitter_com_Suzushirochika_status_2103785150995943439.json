@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2103746921689227559",
+    "created_at": "2026-09-26T09:54:01.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T10:54:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103785150995943439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2361773809",
+          "start": 0,
+          "username": "uuoya1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103785150995943439",
+    "in_reply_to_user_id": "2361773809",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103746921689227559",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uuoya1 伪人来着"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1844,
+        "media_key": "3_2103746901506134016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTICqSmaEAACrnx.jpg",
+        "width": 1162
+      },
+      {
+        "height": 1185,
+        "media_key": "3_2103746901522935808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTICqSqacAAZCFY.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2103746921689227559",
+        "created_at": "2026-09-26T09:54:01.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T10:54:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103785150995943439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2361773809",
+              "start": 0,
+              "username": "uuoya1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103785150995943439",
+        "in_reply_to_user_id": "2361773809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103746921689227559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uuoya1 伪人来着"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103746901506134016",
+            "3_2103746901522935808"
+          ]
+        },
+        "author_id": "2361773809",
+        "conversation_id": "2103746921689227559",
+        "created_at": "2026-09-26T07:22:06.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T08:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103746921689227559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OGfIjFNKYD",
+              "end": 27,
+              "expanded_url": "https://x.com/uuoya1/status/2103746921689227559/photo/1",
+              "media_key": "3_2103746901506134016",
+              "start": 4,
+              "url": "https://t.co/OGfIjFNKYD"
+            },
+            {
+              "display_url": "pic.x.com/OGfIjFNKYD",
+              "end": 27,
+              "expanded_url": "https://x.com/uuoya1/status/2103746921689227559/photo/1",
+              "media_key": "3_2103746901522935808",
+              "start": 4,
+              "url": "https://t.co/OGfIjFNKYD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103746921689227559",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103746901506134016"
+          },
+          {
+            "media_key": "3_2103746901522935808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 13191,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "？神了 https://t.co/OGfIjFNKYD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103785150995943439",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15293,
+          "following_count": 758,
+          "like_count": 91459,
+          "listed_count": 14,
+          "media_count": 977,
+          "tweet_count": 18421
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-02-25T22:59:08.000Z",
+        "description": "我也想被爱 小号@ckyoa7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 8,
+                "username": "ckyoa7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ckyoa3",
+                "end": 23,
+                "expanded_url": "http://t.me/ckyoa3",
+                "start": 0,
+                "url": "https://t.co/wFsGmUQBiN"
+              }
+            ]
+          }
+        },
+        "id": "2361773809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103746921689227559",
+        "name": "uu",
+        "pinned_tweet_id": "2096640861677420854",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097024205669986304/A1TDEBzW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5758,
+          "following_count": 6,
+          "like_count": 202,
+          "listed_count": 8,
+          "media_count": 38,
+          "tweet_count": 191
+        },
+        "url": "https://t.co/wFsGmUQBiN",
+        "username": "uuoya1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
