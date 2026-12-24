@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2109882462562365766",
+    "created_at": "2026-10-13T08:50:43.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T09:50:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109929816862437682"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1886447746267357184",
+          "start": 0,
+          "username": "Rainisrainin"
+        },
+        {
+          "end": 28,
+          "id": "2089778045838319616",
+          "start": 19,
+          "username": "johnybyw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109929816862437682",
+    "in_reply_to_user_id": "1886447746267357184",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109882462562365766",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rainisrainin 便民链接：@johnybyw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2109882448788254721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfO6JXa8AEhHi6.jpg",
+        "width": 852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2109882462562365766",
+        "created_at": "2026-10-13T08:50:43.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T09:50:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109929816862437682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1886447746267357184",
+              "start": 0,
+              "username": "Rainisrainin"
+            },
+            {
+              "end": 28,
+              "id": "2089778045838319616",
+              "start": 19,
+              "username": "johnybyw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109929816862437682",
+        "in_reply_to_user_id": "1886447746267357184",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109882462562365766",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rainisrainin 便民链接：@johnybyw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109882448788254721"
+          ]
+        },
+        "author_id": "1886447746267357184",
+        "conversation_id": "2109882462562365766",
+        "created_at": "2026-10-13T05:42:33.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109882462562365766"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GI4lW28hvE",
+              "end": 35,
+              "expanded_url": "https://x.com/Rainisrainin/status/2109882462562365766/photo/1",
+              "media_key": "3_2109882448788254721",
+              "start": 12,
+              "url": "https://t.co/GI4lW28hvE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109882462562365766",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109882448788254721"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5827,
+          "like_count": 121,
+          "quote_count": 0,
+          "reply_count": 28,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "盘点那些喜欢被骂的男孩 https://t.co/GI4lW28hvE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109929816862437682",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15373,
+          "following_count": 760,
+          "like_count": 93452,
+          "listed_count": 14,
+          "media_count": 936,
+          "tweet_count": 18721
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-03T16:12:57.000Z",
+        "description": "祝你幸福",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rainieinrain",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rainieinrain",
+                "start": 0,
+                "url": "https://t.co/RjzRHjs6nH"
+              }
+            ]
+          }
+        },
+        "id": "1886447746267357184",
+        "is_identity_verified": false,
+        "location": "ᓀ‸ᓂ",
+        "most_recent_tweet_id": "2109926594269806852",
+        "name": "时雨",
+        "pinned_tweet_id": "2092587696430731378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886447746267357184/1750841741",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093806870461087744/cdbH93H7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 24,
+          "like_count": 3491,
+          "listed_count": 3,
+          "media_count": 62,
+          "tweet_count": 526
+        },
+        "url": "https://t.co/RjzRHjs6nH",
+        "username": "Rainisrainin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T18:15:02.000Z",
+        "description": "🇨🇳",
+        "id": "2089778045838319616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109871626787688618",
+        "name": "小狗狗",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089778045838319616/1791690297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109861957541220354/18O7OXSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 2,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "johnybyw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

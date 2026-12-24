@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2109873288914833510",
+    "created_at": "2026-10-13T09:01:29.000Z",
+    "display_text_range": [
+      25,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:01:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109932524294267167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2083858416402079745",
+          "start": 0,
+          "username": "EvansRichter"
+        },
+        {
+          "end": 24,
+          "id": "2088641724847710208",
+          "start": 14,
+          "username": "lixin5jtg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109932524294267167",
+    "in_reply_to_user_id": "2083858416402079745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109873288914833510",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EvansRichter @lixin5jtg 这家伙在说什么呢嗑了多少。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1354,
+        "media_key": "3_2109873278773026816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfGkYZa4AAJWWS.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2109873288914833510",
+        "created_at": "2026-10-13T09:01:29.000Z",
+        "display_text_range": [
+          25,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:01:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109932524294267167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083858416402079745",
+              "start": 0,
+              "username": "EvansRichter"
+            },
+            {
+              "end": 24,
+              "id": "2088641724847710208",
+              "start": 14,
+              "username": "lixin5jtg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109932524294267167",
+        "in_reply_to_user_id": "2083858416402079745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109873288914833510",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EvansRichter @lixin5jtg 这家伙在说什么呢嗑了多少。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109873278773026816"
+          ]
+        },
+        "author_id": "2083858416402079745",
+        "conversation_id": "2109873288914833510",
+        "created_at": "2026-10-13T05:06:06.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109873288914833510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 59,
+              "id": "2088641724847710208",
+              "start": 49,
+              "username": "lixin5jtg"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0akWrmXJkn",
+              "end": 83,
+              "expanded_url": "https://x.com/EvansRichter/status/2109873288914833510/photo/1",
+              "media_key": "3_2109873278773026816",
+              "start": 60,
+              "url": "https://t.co/0akWrmXJkn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109873288914833510",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109873278773026816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 520,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "首先恭喜我喜提毕业证，其次，认为缠足色情和跨女之间到底有什么关系？你他妈这不是不恰当是没逻辑脑残 @lixin5jtg https://t.co/0akWrmXJkn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109932524294267167",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15375,
+          "following_count": 760,
+          "like_count": 93457,
+          "listed_count": 14,
+          "media_count": 936,
+          "tweet_count": 18724
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 19岁\n自由意识共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109930424457912429",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 394,
+          "following_count": 1000,
+          "like_count": 15230,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 3742
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T15:00:02.000Z",
+        "description": "为女人说话。\n送给某些男的：\n你对我的百般解读和注解，构不成万分之一的我，却是一览无余的你自己。\n辱骂我的人做一辈子的穷鬼",
+        "id": "2088641724847710208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109927176724160606",
+        "name": "飞天大母猴",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088663462998315008/XE12Buzb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1508,
+          "following_count": 12,
+          "like_count": 3523,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 1459
+        },
+        "url": "",
+        "username": "lixin5jtg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

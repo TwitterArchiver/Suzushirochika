@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2131218378266210415",
+    "created_at": "2026-12-11T07:19:34.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T08:19:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131287761038811612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2115439532355256320",
+          "start": 0,
+          "username": "LycorisNeko23"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131287761038811612",
+    "in_reply_to_user_id": "2115439532355256320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131287130332622915",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LycorisNeko23 抱抱你 小心阿片"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2131218378266210415",
+        "created_at": "2026-12-11T07:19:34.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T08:19:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131287761038811612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2115439532355256320",
+              "start": 0,
+              "username": "LycorisNeko23"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131287761038811612",
+        "in_reply_to_user_id": "2115439532355256320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131287130332622915",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LycorisNeko23 抱抱你 小心阿片"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115439532355256320",
+        "conversation_id": "2131218378266210415",
+        "created_at": "2026-12-11T07:17:03.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T08:17:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131287130332622915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131287130332622915",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131286991031676936",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 咬碎！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131287761038811612",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15430,
+          "following_count": 760,
+          "like_count": 97528,
+          "listed_count": 14,
+          "media_count": 904,
+          "tweet_count": 19138
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T13:45:41.000Z",
+        "description": "叫我Lycoris就好/國中生，有時玩點稀罕小玩意找找樂子/性取向是半導體/ASD＆ADHD/Follow, RTs and Links ≠ Endorsement",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/LycorisLab",
+                "end": 23,
+                "expanded_url": "http://t.me/LycorisLab",
+                "start": 0,
+                "url": "https://t.co/cizwB4I4lz"
+              }
+            ]
+          }
+        },
+        "id": "2115439532355256320",
+        "is_identity_verified": false,
+        "location": "雲上",
+        "most_recent_tweet_id": "2131287130332622915",
+        "name": "Lycoris🌌",
+        "pinned_tweet_id": "2118204350615192045",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115439532355256320/1793420234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129539053444042752/XfLwqdZD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 363,
+          "like_count": 2161,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 408
+        },
+        "url": "https://t.co/cizwB4I4lz",
+        "username": "LycorisNeko23",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

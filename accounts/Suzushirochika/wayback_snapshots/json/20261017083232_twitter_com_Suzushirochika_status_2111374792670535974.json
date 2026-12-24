@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2111358484315087225",
+    "created_at": "2026-10-17T08:32:32.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T09:32:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111374792670535974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2107101597918781440",
+          "start": 0,
+          "username": "hsinnn_n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111374792670535974",
+    "in_reply_to_user_id": "2107101597918781440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111358484315087225",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hsinnn_n 可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2111358478312984576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0NWX1a0AAoUZp.jpg",
+        "width": 972
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2111358484315087225",
+        "created_at": "2026-10-17T08:32:32.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:32:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111374792670535974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2107101597918781440",
+              "start": 0,
+              "username": "hsinnn_n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111374792670535974",
+        "in_reply_to_user_id": "2107101597918781440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111358484315087225",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsinnn_n 可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111358478312984576"
+          ]
+        },
+        "author_id": "2107101597918781440",
+        "conversation_id": "2111358484315087225",
+        "created_at": "2026-10-17T07:27:44.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:27:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111358484315087225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Iimn49fRgu",
+              "end": 40,
+              "expanded_url": "https://x.com/hsinnn_n/status/2111358484315087225/photo/1",
+              "media_key": "3_2111358478312984576",
+              "start": 17,
+              "url": "https://t.co/Iimn49fRgu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111358484315087225",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111358478312984576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 851,
+          "like_count": 77,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "感覺沒有人會喜歡眼鏡ver... https://t.co/Iimn49fRgu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111374792670535974",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15385,
+          "following_count": 759,
+          "like_count": 93845,
+          "listed_count": 14,
+          "media_count": 937,
+          "tweet_count": 18790
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T13:41:34.000Z",
+        "description": "地雷系 ୨ ᰔᩚ 水手服 ۶ৎ⋆⑅˚ 雙馬尾 ૮ ˶´ ᵕˋ ˶ა♡\n一隻可愛的鹿鹿 被稱為好運小鹿\n靠賣萌過生活的\n不玩交友軟體 只有這個推特跟thread\n創推特是怕再被meta判定為兒童꒦ິ^꒦ິ",
+        "id": "2107101597918781440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111361929939943691",
+        "name": "鹿乃かの",
+        "pinned_tweet_id": "2107339437445415167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107101597918781440/1791212764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107104248215519232/oU4WGurA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 5,
+          "like_count": 158,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "hsinnn_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

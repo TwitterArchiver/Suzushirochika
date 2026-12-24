@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2124415372933861588",
+    "created_at": "2026-11-22T08:20:12.000Z",
+    "display_text_range": [
+      17,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T09:20:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124417652991152391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1614995848819245056",
+          "start": 0,
+          "username": "sheijiangshiwan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124417652991152391",
+    "in_reply_to_user_id": "1614995848819245056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124415372933861588",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sheijiangshiwan 天津有航母潜艇（记不清什么舰种了？）可以买门票上去玩"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2124415372933861588",
+        "created_at": "2026-11-22T08:20:12.000Z",
+        "display_text_range": [
+          17,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:20:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124417652991152391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1614995848819245056",
+              "start": 0,
+              "username": "sheijiangshiwan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124417652991152391",
+        "in_reply_to_user_id": "1614995848819245056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124415372933861588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sheijiangshiwan 天津有航母潜艇（记不清什么舰种了？）可以买门票上去玩"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1614995848819245056",
+        "conversation_id": "2124415372933861588",
+        "created_at": "2026-11-22T08:11:09.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:11:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124415372933861588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124415372933861588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "准备进入快活摸鱼状态（\n筹备一下12月的旅行计划（\nw....\n有天津北京的推友推荐下有啥好玩的吗？\nw....\n准备租车去所以地点没问题w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124417652991152391",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15396,
+          "following_count": 758,
+          "like_count": 96473,
+          "listed_count": 14,
+          "media_count": 900,
+          "tweet_count": 18963
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-16T14:39:59.000Z",
+        "description": "UmbraRainbow@163.com 欢迎来发邮件喵\nEN CN/意识形态宽容/少block/颜文字使用者/工程技术爱好者/失业中/尊重一切性别（性）取向与意识形态，小号@umbra1OwO1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "umbra1OwO1"
+              }
+            ]
+          }
+        },
+        "id": "1614995848819245056",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2124415426155421704",
+        "name": "雨伞Umbra☂OwO",
+        "pinned_tweet_id": "1785352653763178698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614995848819245056/1706260719",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1688782857626681345/hOwTOf5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 952,
+          "following_count": 4104,
+          "like_count": 32818,
+          "listed_count": 4,
+          "media_count": 1967,
+          "tweet_count": 50353
+        },
+        "url": "",
+        "username": "sheijiangshiwan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

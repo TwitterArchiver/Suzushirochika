@@ -1,0 +1,161 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133251985269014589",
+    "created_at": "2026-12-16T17:33:19.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:33:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133254156454678559"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2133254156454678559",
+    "in_reply_to_user_id": "1253292430792839174",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133251985269014589",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果努力思考就可以得到答案的话，只要能够努力就总是会胜利吧。到底要用什么好技巧去辅助这糟糕的底色，才可以减少困扰，我真的很需要各种答案。无忧无虑生活着就让自己变得很难去记得换位思考，继续烙印着不健全的思维。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133251985269014589",
+        "created_at": "2026-12-16T17:33:19.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:33:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133254156454678559"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133254156454678559",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133251985269014589",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果努力思考就可以得到答案的话，只要能够努力就总是会胜利吧。到底要用什么好技巧去辅助这糟糕的底色，才可以减少困扰，我真的很需要各种答案。无忧无虑生活着就让自己变得很难去记得换位思考，继续烙印着不健全的思维。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133251985269014589",
+        "created_at": "2026-12-16T17:24:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:24:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133251985269014589"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133251985269014589",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好难过。我在过分打扰别人但却又根本不明白要怎么处理。而且现在才意识到也太晚了……感觉去道歉或者去突然改变过分打扰的方式再或者自恨都很差劲。想不出任何一种看起来不莫名其妙的方法，非常不健全的性格也很糟糕，想到自己会永远带着这样糟糕的思维模式，这样莫名其妙的人已经不知道说什么好了……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133254156454678559",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15431,
+          "following_count": 761,
+          "like_count": 97969,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19206
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

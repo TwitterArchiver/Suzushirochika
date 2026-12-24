@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2124110592000528671",
+    "created_at": "2026-11-22T02:40:17.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:40:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124332107455750186"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124332107455750186",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124110592000528671",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele 乳化 正//审"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2242,
+        "media_key": "3_2123777379277369344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXksRjHWcAA2fGC.jpg",
+        "width": 1558
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2124110592000528671",
+        "created_at": "2026-11-22T02:40:17.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:40:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124332107455750186"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124332107455750186",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124110592000528671",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele 乳化 正//审"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123777379277369344"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2124110592000528671",
+        "created_at": "2026-11-21T12:00:03.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124110592000528671"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VucRhigOx0",
+              "end": 154,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2124110592000528671/photo/1",
+              "media_key": "3_2123777379277369344",
+              "start": 131,
+              "url": "https://t.co/VucRhigOx0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124110592000528671",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123777379277369344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "“这种情况我可以在政审的时候举报她吗？”\n\n11月17日，一名网友在匿名问答平台向一个大V博主提问：\n自己的朋友喜欢某个日本辱华IP，购买了大量正版周边，还使用该IP角色作为头像和背景。她大学期间经常前往日本、韩国旅游，还曾发过“在日本、韩国好幸福”之类的话。\n最后该网友问：“这种情况我可以在政审的时候举报她吗？”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 90269,
+          "like_count": 388,
+          "quote_count": 5,
+          "reply_count": 63,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "“这种情况我可以在政审的时候举报她吗？”\n\n11月17日，一名网友在匿名问答平台向一个大V博主提问：\n自己的朋友喜欢某个日本辱华IP，购买了大量正版周边，还使用该IP角色作为头像和背景。她大学期间经常前往日本、韩国旅游，还曾发过“在日本、韩国好幸福”之类的话。 https://t.co/VucRhigOx0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124332107455750186",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15391,
+          "following_count": 757,
+          "like_count": 96400,
+          "listed_count": 14,
+          "media_count": 900,
+          "tweet_count": 18960
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2124329519876039135",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2283524,
+          "following_count": 1083,
+          "like_count": 10797,
+          "listed_count": 8974,
+          "media_count": 57332,
+          "tweet_count": 64787
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

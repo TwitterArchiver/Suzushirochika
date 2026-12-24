@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133584232308166727",
+    "created_at": "2026-12-17T23:05:57.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T00:05:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133700253576839650"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1778447243735109632",
+          "start": 0,
+          "username": "halfway0f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133700253576839650",
+    "in_reply_to_user_id": "1778447243735109632",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133584232308166727",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@halfway0f 桔桔……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133584232308166727",
+        "created_at": "2026-12-17T23:05:57.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T00:05:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133700253576839650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1778447243735109632",
+              "start": 0,
+              "username": "halfway0f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133700253576839650",
+        "in_reply_to_user_id": "1778447243735109632",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133584232308166727",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halfway0f 桔桔……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1778447243735109632",
+        "conversation_id": "2133584232308166727",
+        "created_at": "2026-12-17T15:24:55.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:24:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133584232308166727"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/halfway0f/stat…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/halfway0f/status/2133569446451265987",
+              "start": 45,
+              "url": "https://t.co/hi3Q7DhYwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133584232308166727",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 918,
+          "like_count": 40,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133569446451265987",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家好，我是小学桔。我发疯号被马斯克炸了。如果你认出了我并且还愿意互关我请和我…！互关！ https://t.co/hi3Q7DhYwQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133700253576839650",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15427,
+          "following_count": 761,
+          "like_count": 98023,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19218
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-11T15:37:28.000Z",
+        "description": "#すこ部 病み垢/우울계 喜欢毛绒玩偶和洋服。弹钢琴，玩独立游戏。绿党阵营。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 4,
+                "start": 0,
+                "tag": "すこ部"
+              }
+            ]
+          }
+        },
+        "id": "1778447243735109632",
+        "is_identity_verified": false,
+        "location": "한국어/中文/ENG",
+        "most_recent_tweet_id": "2133606428564951459",
+        "name": "小学桔🍊非常无奈！",
+        "pinned_tweet_id": "1918682171323076916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1778447243735109632/1797370240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132946611663966208/pkZJtDiU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 47,
+          "like_count": 248,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 552
+        },
+        "url": "",
+        "username": "halfway0f",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

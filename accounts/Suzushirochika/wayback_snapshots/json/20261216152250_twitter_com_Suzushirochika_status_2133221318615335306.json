@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133221318615335306",
+    "created_at": "2026-12-16T15:22:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T16:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133221318615335306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2100455535296532480",
+          "start": 3,
+          "username": "TachiSherry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133221318615335306",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133198798906163512",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TachiSherry: 苏州昆山的警察因为有人报警举报我抑郁症想死的发言对我暴力执法，\n\n他们让我失去了工作，无视我本人拒绝强制把我遣返回户籍地，摧毁我全部的生活\n\n这个帖子下午被警察删了，X最近3天的所有帖子都被删了，所有的录音和证据都被删了，还删掉了我手机上的所有…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2532,
+        "media_key": "3_2133198751380729856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZqk9lNa8AAVoh2.jpg",
+        "width": 1170
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2133198751372279808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZqk9lLaAAARoqR.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2133198751368110080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZqk9lKaYAA08Wk.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133221318615335306",
+        "created_at": "2026-12-16T15:22:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133221318615335306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2100455535296532480",
+              "start": 3,
+              "username": "TachiSherry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133221318615335306",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133198798906163512",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TachiSherry: 苏州昆山的警察因为有人报警举报我抑郁症想死的发言对我暴力执法，\n\n他们让我失去了工作，无视我本人拒绝强制把我遣返回户籍地，摧毁我全部的生活\n\n这个帖子下午被警察删了，X最近3天的所有帖子都被删了，所有的录音和证据都被删了，还删掉了我手机上的所有…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133198751380729856",
+            "3_2133198751372279808",
+            "3_2133198751368110080"
+          ]
+        },
+        "author_id": "2100455535296532480",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2133198798906163512",
+        "created_at": "2026-12-16T13:53:21.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T14:53:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133198798906163512"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/unNwYWIeFp",
+              "end": 166,
+              "expanded_url": "https://x.com/TachiSherry/status/2133198798906163512/photo/1",
+              "media_key": "3_2133198751380729856",
+              "start": 143,
+              "url": "https://t.co/unNwYWIeFp"
+            },
+            {
+              "display_url": "pic.x.com/unNwYWIeFp",
+              "end": 166,
+              "expanded_url": "https://x.com/TachiSherry/status/2133198798906163512/photo/2",
+              "media_key": "3_2133198751372279808",
+              "start": 143,
+              "url": "https://t.co/unNwYWIeFp"
+            },
+            {
+              "display_url": "pic.x.com/unNwYWIeFp",
+              "end": 166,
+              "expanded_url": "https://x.com/TachiSherry/status/2133198798906163512/photo/3",
+              "media_key": "3_2133198751368110080",
+              "start": 143,
+              "url": "https://t.co/unNwYWIeFp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133198798906163512",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133198751380729856"
+          },
+          {
+            "media_key": "3_2133198751372279808"
+          },
+          {
+            "media_key": "3_2133198751368110080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "苏州昆山的警察因为有人报警举报我抑郁症想死的发言对我暴力执法，\n\n他们让我失去了工作，无视我本人拒绝强制把我遣返回户籍地，摧毁我全部的生活\n\n这个帖子下午被警察删了，X最近3天的所有帖子都被删了，所有的录音和证据都被删了，还删掉了我手机上的所有翻墙工具和国外软件（X，Discord）\n\n警察一直扣着我的手机，有两个警察监视我押送我去火车站，期间一直不给我手机\n\n我会实名举报你们的，反正我也打算死了，过几天我会把完整经过发出来的，应该是遗书了，我根本就没犯法，只是因为说了几句想自杀的话被人报警…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2239,
+          "like_count": 52,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "苏州昆山的警察因为有人报警举报我抑郁症想死的发言对我暴力执法，\n\n他们让我失去了工作，无视我本人拒绝强制把我遣返回户籍地，摧毁我全部的生活\n\n这个帖子下午被警察删了，X最近3天的所有帖子都被删了，所有的录音和证据都被删了，还删掉了我手机上的所有翻墙工具和国外软件（X，Discord） https://t.co/unNwYWIeFp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133221318615335306",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15429,
+          "following_count": 761,
+          "like_count": 97967,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19204
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-09-17T05:24:36.000Z",
+        "description": "QQ 2390878368",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/2390878368",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/2390878368",
+                "start": 0,
+                "url": "https://t.co/yu9VHY25l6"
+              }
+            ]
+          }
+        },
+        "id": "2100455535296532480",
+        "is_identity_verified": true,
+        "location": "区",
+        "most_recent_tweet_id": "2133202065635856888",
+        "name": "四季",
+        "pinned_tweet_id": "2133117846683275554",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132989899376898048/oAeIovSS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2019,
+          "following_count": 1846,
+          "like_count": 13410,
+          "listed_count": 2,
+          "media_count": 255,
+          "tweet_count": 1254
+        },
+        "url": "https://t.co/yu9VHY25l6",
+        "username": "TachiSherry",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

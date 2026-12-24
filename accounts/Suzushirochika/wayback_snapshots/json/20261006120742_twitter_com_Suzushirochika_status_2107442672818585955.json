@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107426182513951077",
+    "created_at": "2026-10-06T12:07:42.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T13:07:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107442672818585955"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1826722103305084928",
+          "start": 0,
+          "username": "qngxiomo188612"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107442672818585955",
+    "in_reply_to_user_id": "1826722103305084928",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107426182513951077",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qngxiomo188612 我也…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107426182513951077",
+        "created_at": "2026-10-06T12:07:42.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:07:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107442672818585955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1826722103305084928",
+              "start": 0,
+              "username": "qngxiomo188612"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107442672818585955",
+        "in_reply_to_user_id": "1826722103305084928",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107426182513951077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qngxiomo188612 我也…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826722103305084928",
+        "conversation_id": "2107426182513951077",
+        "created_at": "2026-10-06T11:02:10.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107426182513951077"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107426182513951077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 417,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人懂吗 我不想跟任何一个陌生人说话 房东中介客服外卖员快递员小区管家 我做不到跟任何一个陌生人打电话沟通解决问题 我好需要一个朋友 一个话事人 替我出面跟这些人沟通。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107442672818585955",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15332,
+          "following_count": 756,
+          "like_count": 92734,
+          "listed_count": 14,
+          "media_count": 990,
+          "tweet_count": 18620
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-22T20:44:58.000Z",
+        "description": "🐈‍⬛不过门槛别给我发信息 除了口令红包都不回复 ｜不玩X和抖音以外的任何平台 盗图4000+ 财运全部给我 替我挡灾",
+        "id": "1826722103305084928",
+        "is_identity_verified": false,
+        "location": "广佛深港",
+        "most_recent_tweet_id": "2107436174356979877",
+        "name": "一只坏",
+        "pinned_tweet_id": "2106726134239154668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826722103305084928/1789149453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1929301021756645376/MtbMOtDU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23167,
+          "following_count": 8,
+          "like_count": 5074,
+          "listed_count": 65,
+          "media_count": 56,
+          "tweet_count": 111
+        },
+        "url": "",
+        "username": "qngxiomo188612",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

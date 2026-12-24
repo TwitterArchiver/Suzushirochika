@@ -1,0 +1,564 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2124536648503636473",
+    "created_at": "2026-11-22T16:27:53.000Z",
+    "display_text_range": [
+      59,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:27:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124540382679802111"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1681716872415440896",
+          "start": 0,
+          "username": "Ajs_ririka"
+        },
+        {
+          "end": 26,
+          "id": "1714571705694420992",
+          "start": 12,
+          "username": "Ayuki_Believe"
+        },
+        {
+          "end": 42,
+          "id": "1960185973465067520",
+          "start": 27,
+          "username": "pxy2tl0iu84268"
+        },
+        {
+          "end": 58,
+          "id": "2049457308447735808",
+          "start": 43,
+          "username": "LittleGirlmTvT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124540382679802111",
+    "in_reply_to_user_id": "1681716872415440896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124536648503636473",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ajs_ririka @Ayuki_Believe @pxy2tl0iu84268 @LittleGirlmTvT 其实是我把我没中一等奖的世界线都删掉了。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1544,
+        "media_key": "3_2124535701480124416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvd9tdbsAAqcAu.jpg",
+        "width": 2041
+      },
+      {
+        "height": 1272,
+        "media_key": "3_2124535874994233344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXveHz2a4AASbwt.jpg",
+        "width": 1612
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2124536648503636473",
+        "created_at": "2026-11-22T16:27:53.000Z",
+        "display_text_range": [
+          59,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:27:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124540382679802111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1681716872415440896",
+              "start": 0,
+              "username": "Ajs_ririka"
+            },
+            {
+              "end": 26,
+              "id": "1714571705694420992",
+              "start": 12,
+              "username": "Ayuki_Believe"
+            },
+            {
+              "end": 42,
+              "id": "1960185973465067520",
+              "start": 27,
+              "username": "pxy2tl0iu84268"
+            },
+            {
+              "end": 58,
+              "id": "2049457308447735808",
+              "start": 43,
+              "username": "LittleGirlmTvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124540382679802111",
+        "in_reply_to_user_id": "1681716872415440896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124536648503636473",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ajs_ririka @Ayuki_Believe @pxy2tl0iu84268 @LittleGirlmTvT 其实是我把我没中一等奖的世界线都删掉了。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124535701480124416",
+            "3_2124535874994233344"
+          ]
+        },
+        "author_id": "1681716872415440896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2124536648503636473",
+        "created_at": "2026-11-22T16:13:03.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:13:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124536648503636473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 57,
+              "id": "1253292430792839174",
+              "start": 42,
+              "username": "Suzushirochika"
+            },
+            {
+              "end": 73,
+              "id": "1714571705694420992",
+              "start": 59,
+              "username": "Ayuki_Believe"
+            },
+            {
+              "end": 90,
+              "id": "1960185973465067520",
+              "start": 75,
+              "username": "pxy2tl0iu84268"
+            },
+            {
+              "end": 106,
+              "id": "2049457308447735808",
+              "start": 91,
+              "username": "LittleGirlmTvT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lKfyyKI77K",
+              "end": 155,
+              "expanded_url": "https://x.com/Ajs_ririka/status/2124536648503636473/photo/1",
+              "media_key": "3_2124535701480124416",
+              "start": 132,
+              "url": "https://t.co/lKfyyKI77K"
+            },
+            {
+              "display_url": "pic.x.com/lKfyyKI77K",
+              "end": 155,
+              "expanded_url": "https://x.com/Ajs_ririka/status/2124536648503636473/photo/2",
+              "media_key": "3_2124535874994233344",
+              "start": 132,
+              "url": "https://t.co/lKfyyKI77K"
+            },
+            {
+              "display_url": "x.com/Ajs_ririka/sta…",
+              "end": 179,
+              "expanded_url": "https://twitter.com/Ajs_ririka/status/2123955481895113151",
+              "start": 156,
+              "url": "https://t.co/4drLeQBMvI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124536648503636473",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124535701480124416"
+          },
+          {
+            "media_key": "3_2124535874994233344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 38,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123955481895113151",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天一天都没有合适的候选人参与抽奖报名...\n所以提前用ChatGPT开了。\n恭喜 @Suzushirochika  @Ayuki_Believe  @pxy2tl0iu84268 @LittleGirlmTvT\n中奖了喵。\n次数对应奖励喵。\n谢谢大家的参与喵。 https://t.co/lKfyyKI77K https://t.co/4drLeQBMvI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124540382679802111",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15396,
+          "following_count": 758,
+          "like_count": 96519,
+          "listed_count": 14,
+          "media_count": 900,
+          "tweet_count": 18971
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-19T17:25:30.000Z",
+        "description": "流浪猫的爱和被丢掉的花一样\n只适合出现在垃圾桶里",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ajs_ririka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ajs_ririka",
+                "start": 0,
+                "url": "https://t.co/5V4ZiY9GOF"
+              }
+            ]
+          }
+        },
+        "id": "1681716872415440896",
+        "is_identity_verified": false,
+        "location": "精神世界",
+        "most_recent_tweet_id": "2124536648503636473",
+        "name": "Ririka",
+        "pinned_tweet_id": "2117827212066107677",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681716872415440896/1763025470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109333063809568770/wwbvHrka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 1366,
+          "like_count": 43494,
+          "listed_count": 2,
+          "media_count": 1208,
+          "tweet_count": 25241
+        },
+        "url": "https://t.co/5V4ZiY9GOF",
+        "username": "Ajs_ririka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-18T09:19:08.000Z",
+        "description": "高强度冲浪美乐蒂 性别也是美乐蒂（中文繁體English ok）唯一指定老公@Takitsuki_Shoko",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 38,
+                "username": "Takitsuki_Shoko"
+              }
+            ]
+          }
+        },
+        "id": "1714571705694420992",
+        "is_identity_verified": false,
+        "location": "美乐蒂家",
+        "most_recent_tweet_id": "2124511133755482302",
+        "name": "TekeliLi_iLilekeT",
+        "pinned_tweet_id": "2063149674266235268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714571705694420992/1786617534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054592931852701696/W1JmW_Gf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4011,
+          "following_count": 653,
+          "like_count": 13631,
+          "listed_count": 8,
+          "media_count": 1845,
+          "tweet_count": 5173
+        },
+        "url": "",
+        "username": "Ayuki_Believe",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-26T03:42:14.000Z",
+        "description": "可以叫我小夜/Nami，什么都发（看心情\n焦虑/双向/自伤/重加工/次抛脸/情绪不稳定  原来的号挂了，这是我的碎碎念空间～\n主动互动是因为喜欢你，欢迎互fo，同类尤其是女孩子我都会回，我很温良\n匿名纸条：https://t.co/E2vsCsPaPe 请找我玩",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 126,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 103,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 0,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          }
+        },
+        "id": "1960185973465067520",
+        "is_identity_verified": false,
+        "location": "1.8KM",
+        "most_recent_tweet_id": "2124516986634023218",
+        "name": "NighttideOo",
+        "pinned_tweet_id": "2104125220173062551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960185973465067520/1794072959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119121697211396096/g4auOamh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 775,
+          "following_count": 70,
+          "like_count": 2284,
+          "listed_count": 2,
+          "media_count": 97,
+          "tweet_count": 951
+        },
+        "url": "https://t.co/E2vsCsPaPe",
+        "username": "pxy2tl0iu84268",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-29T11:57:09.000Z",
+        "description": "⭕sub｜DDLG｜enfp｜\n俺叫小兔｜喜欢分享日常｜碎碎念｜૮₍ ˊᗜˋ₎ა \n有提问箱可以向我提问好嘛！我也想玩！🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E5%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E5%85%94%E4%B8%8D%E4%B9%96",
+                "start": 0,
+                "url": "https://t.co/aRlCm0Nbs7"
+              }
+            ]
+          }
+        },
+        "id": "2049457308447735808",
+        "is_identity_verified": false,
+        "location": "外太空",
+        "most_recent_tweet_id": "2124500729851449830",
+        "name": "Fork",
+        "pinned_tweet_id": "2065060877276241985",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049457308447735808/1781184829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065062281042706432/lfnyzzcW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 86,
+          "like_count": 72,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 806
+        },
+        "url": "https://t.co/aRlCm0Nbs7",
+        "username": "LittleGirlmTvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107479837367734362",
+    "created_at": "2026-10-06T14:35:22.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:35:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107479837367734362"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aomiaomi1144/s…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/aomiaomi1144/status/2107450657754226832",
+          "start": 41,
+          "url": "https://t.co/xZQQKqa0Mu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107479837367734362",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107450657754226832",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "なんもねえ なんもねえ\nなんもねえよ俺ら\n終わってる 終わってる\n笑ったら殺すぞ https://t.co/xZQQKqa0Mu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 503,
+        "media_key": "3_2107450645964025856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8rMl5acAAAius.jpg",
+        "width": 612
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107479837367734362",
+        "created_at": "2026-10-06T14:35:22.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107479837367734362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aomiaomi1144/s…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/aomiaomi1144/status/2107450657754226832",
+              "start": 41,
+              "url": "https://t.co/xZQQKqa0Mu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107479837367734362",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107450657754226832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "なんもねえ なんもねえ\nなんもねえよ俺ら\n終わってる 終わってる\n笑ったら殺すぞ https://t.co/xZQQKqa0Mu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107450645964025856"
+          ]
+        },
+        "author_id": "1826355600894427136",
+        "conversation_id": "2107450657754226832",
+        "created_at": "2026-10-06T12:39:26.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107450657754226832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f2LJYg3LWV",
+              "end": 165,
+              "expanded_url": "https://x.com/aomiaomi1144/status/2107450657754226832/photo/1",
+              "media_key": "3_2107450645964025856",
+              "start": 142,
+              "url": "https://t.co/f2LJYg3LWV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107450657754226832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107450645964025856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 242,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "听到真正的好歌…我真的会有生理反应…\n\n具体来说就是从耳后一直到尾椎骨，加上两条大腿都汗毛竖立，酥酥麻麻的电流感在其中穿行，大脑此时都忘了思考，眼睛虽然睁着但已经不聚焦了…当然也不是随时随地都这样，环境得要安静舒适，频繁地听也没法有这种感受…\n\n现在想起来好像猫儿的应激反应一样…… https://t.co/f2LJYg3LWV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107479837367734362",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15333,
+          "following_count": 756,
+          "like_count": 92787,
+          "listed_count": 14,
+          "media_count": 990,
+          "tweet_count": 18631
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T20:30:11.000Z",
+        "description": "翼をください",
+        "id": "1826355600894427136",
+        "is_identity_verified": false,
+        "location": "月球🌖",
+        "most_recent_tweet_id": "2107473220245000525",
+        "name": "🫠",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826355600894427136/1789358897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095091206422417408/0DMmpIps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 859,
+          "like_count": 5633,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1011
+        },
+        "url": "",
+        "username": "aomiaomi1144",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

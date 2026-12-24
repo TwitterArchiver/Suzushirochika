@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2111826320753910270",
+    "created_at": "2026-10-18T14:33:41.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:33:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111828067043959219"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1681716872415440896",
+          "start": 0,
+          "username": "Ajs_ririka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111828067043959219",
+    "in_reply_to_user_id": "1681716872415440896",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111826320753910270",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ajs_ririka 72"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1182,
+        "media_key": "3_2111826291532120064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU620r4aQAA-DJ2.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2111826320753910270",
+        "created_at": "2026-10-18T14:33:41.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:33:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111828067043959219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1681716872415440896",
+              "start": 0,
+              "username": "Ajs_ririka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111828067043959219",
+        "in_reply_to_user_id": "1681716872415440896",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111826320753910270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ajs_ririka 72"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111826291532120064"
+          ]
+        },
+        "author_id": "1681716872415440896",
+        "conversation_id": "2111826320753910270",
+        "created_at": "2026-10-18T14:26:45.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:26:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111826320753910270"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l8I899CJE3",
+              "end": 31,
+              "expanded_url": "https://x.com/Ajs_ririka/status/2111826320753910270/photo/1",
+              "media_key": "3_2111826291532120064",
+              "start": 8,
+              "url": "https://t.co/l8I899CJE3"
+            },
+            {
+              "display_url": "x.com/bby16lab/statu…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/bby16lab/status/2111755148829807068",
+              "start": 32,
+              "url": "https://t.co/OLdLNuTMmb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111826320753910270",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111826291532120064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111755148829807068",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "再玩一次..（ https://t.co/l8I899CJE3 https://t.co/OLdLNuTMmb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111828067043959219",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15389,
+          "following_count": 762,
+          "like_count": 93984,
+          "listed_count": 14,
+          "media_count": 939,
+          "tweet_count": 18816
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-19T17:25:30.000Z",
+        "description": "流浪猫的爱和被丢掉的花一样\n只适合出现在垃圾桶里",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ajs_ririka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ajs_ririka",
+                "start": 0,
+                "url": "https://t.co/5V4ZiY9GOF"
+              }
+            ]
+          }
+        },
+        "id": "1681716872415440896",
+        "is_identity_verified": false,
+        "location": "精神世界",
+        "most_recent_tweet_id": "2111826320753910270",
+        "name": "Ririka",
+        "pinned_tweet_id": "2108437342528925759",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681716872415440896/1763025470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109333063809568770/wwbvHrka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 653,
+          "following_count": 1345,
+          "like_count": 40125,
+          "listed_count": 2,
+          "media_count": 1122,
+          "tweet_count": 24057
+        },
+        "url": "https://t.co/5V4ZiY9GOF",
+        "username": "Ajs_ririka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110777007638544384"
+      ],
+      "media_source_tweet_id": [
+        "2110777271053320601"
+      ]
+    },
+    "author_id": "1253292430792839174",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "1311401968691109888",
+          "name": "安達としまむら"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2110902299673702766",
+    "created_at": "2026-10-16T01:15:01.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T02:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110902299673702766"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "安達としまむら"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1537019382034944000",
+          "start": 3,
+          "username": "kepeng824"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8U4Hi51ZiF",
+          "end": 66,
+          "expanded_url": "https://x.com/kepeng824/status/2110777271053320601/photo/1",
+          "media_key": "3_2110777007638544384",
+          "start": 43,
+          "url": "https://t.co/8U4Hi51ZiF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110902299673702766",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2110777007638544384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110777271053320601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kepeng824: Fly me to the moon\n#安達としまむら https://t.co/8U4Hi51ZiF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3508,
+        "media_key": "3_2110777007638544384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUr8gUxbgAApR_t.jpg",
+        "width": 2480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110777007638544384"
+          ],
+          "media_source_tweet_id": [
+            "2110777271053320601"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1311401968691109888",
+              "name": "安達としまむら"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110902299673702766",
+        "created_at": "2026-10-16T01:15:01.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T02:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110902299673702766"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "安達としまむら"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1537019382034944000",
+              "start": 3,
+              "username": "kepeng824"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8U4Hi51ZiF",
+              "end": 66,
+              "expanded_url": "https://x.com/kepeng824/status/2110777271053320601/photo/1",
+              "media_key": "3_2110777007638544384",
+              "start": 43,
+              "url": "https://t.co/8U4Hi51ZiF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110902299673702766",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110777007638544384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110777271053320601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kepeng824: Fly me to the moon\n#安達としまむら https://t.co/8U4Hi51ZiF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110777007638544384"
+          ]
+        },
+        "author_id": "1537019382034944000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1311401968691109888",
+              "name": "安達としまむら"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110777271053320601",
+        "created_at": "2026-10-15T16:58:12.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:58:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110777271053320601"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 19,
+              "tag": "安達としまむら"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8U4Hi51ZiF",
+              "end": 51,
+              "expanded_url": "https://x.com/kepeng824/status/2110777271053320601/photo/1",
+              "media_key": "3_2110777007638544384",
+              "start": 28,
+              "url": "https://t.co/8U4Hi51ZiF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110777271053320601",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110777007638544384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 3894,
+          "like_count": 577,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "Fly me to the moon\n#安達としまむら https://t.co/8U4Hi51ZiF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110902299673702766",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15383,
+          "following_count": 760,
+          "like_count": 93739,
+          "listed_count": 14,
+          "media_count": 937,
+          "tweet_count": 18774
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-15T10:30:38.000Z",
+        "description": "",
+        "id": "1537019382034944000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110777271053320601",
+        "name": "KePeng",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1537019382034944000/1779871484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070830780008538113/YNYNonVz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 367,
+          "like_count": 1731,
+          "listed_count": 2,
+          "media_count": 114,
+          "tweet_count": 141
+        },
+        "url": "",
+        "username": "kepeng824",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

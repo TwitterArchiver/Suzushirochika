@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107187342834315552",
+    "created_at": "2026-10-06T07:59:15.000Z",
+    "display_text_range": [
+      8,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T08:59:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107380147863298493"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2102797599933923328",
+          "start": 0,
+          "username": "oTvTor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107380147863298493",
+    "in_reply_to_user_id": "2102797599933923328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107187342834315552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oTvTor 巴氯芬20mg+普瑞巴林300～600mg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107187342834315552",
+        "created_at": "2026-10-06T07:59:15.000Z",
+        "display_text_range": [
+          8,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107380147863298493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2102797599933923328",
+              "start": 0,
+              "username": "oTvTor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107380147863298493",
+        "in_reply_to_user_id": "2102797599933923328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107187342834315552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oTvTor 巴氯芬20mg+普瑞巴林300～600mg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102797599933923328",
+        "conversation_id": "2107187342834315552",
+        "created_at": "2026-10-05T19:13:06.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T20:13:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107187342834315552"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107187342834315552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3127,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝们你们现在一般pr都吃多少呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107380147863298493",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15325,
+          "following_count": 756,
+          "like_count": 92627,
+          "listed_count": 14,
+          "media_count": 989,
+          "tweet_count": 18598
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T16:35:16.000Z",
+        "description": "娥是薏米！\n突然解封了！备用@yimiTvT\n06/心理生理都是女/双相/od/自伤/同类互fo大欢迎呀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "yimiTvT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/dmDJo7IXTl"
+              }
+            ]
+          }
+        },
+        "id": "2102797599933923328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107373922115101052",
+        "name": "薏米TvT",
+        "pinned_tweet_id": "2106392273311182955",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102797599933923328/1790362012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 118,
+          "like_count": 1471,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 388
+        },
+        "url": "https://t.co/dmDJo7IXTl",
+        "username": "oTvTor",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

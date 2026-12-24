@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2119628291833541115",
+    "created_at": "2026-11-09T06:58:53.000Z",
+    "display_text_range": [
+      17,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T07:58:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119686146372280371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1552151718548254720",
+          "start": 0,
+          "username": "Battleprogynova"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119686146372280371",
+    "in_reply_to_user_id": "1552151718548254720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119628291833541115",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Battleprogynova 真贱啊 到底是为什么这么恶心还不自知能随口说出这种话"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2119628291833541115",
+        "created_at": "2026-11-09T06:58:53.000Z",
+        "display_text_range": [
+          17,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T07:58:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119686146372280371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1552151718548254720",
+              "start": 0,
+              "username": "Battleprogynova"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119686146372280371",
+        "in_reply_to_user_id": "1552151718548254720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119628291833541115",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Battleprogynova 真贱啊 到底是为什么这么恶心还不自知能随口说出这种话"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552151718548254720",
+        "conversation_id": "2119628291833541115",
+        "created_at": "2026-11-09T03:09:00.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:09:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119628291833541115"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119628291833541115",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 651,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怀疑一个上课总是坐在我前一两排的同学是跨，今天上课的时候看到她被点名起来回答问题出声加上课间休息时从她身边走过看她的蓝粉白屏保才知道她确实是跨。尽管在我看来她在尝试努力融入其他人了，但这样也免不了两个恶臭油腻顺直男在我后面几排互相起哄开黄腔说“你爱的男娘”之类的贱话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119686146372280371",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15394,
+          "following_count": 764,
+          "like_count": 95340,
+          "listed_count": 14,
+          "media_count": 946,
+          "tweet_count": 18946
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-27T04:40:18.000Z",
+        "description": "因为只发送简单幸福生活的大号被顺直入侵后想起的某时创立的小号。\n会随时复活以对顺直进行纯粹人身热爱的顺直爱好者。",
+        "id": "1552151718548254720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119650720945463754",
+        "name": "温和季鱼板🏳️‍⚧️",
+        "pinned_tweet_id": "2098578152146833637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552151718548254720/1658918569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074427288100511744/vQIc3Dh4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 36,
+          "like_count": 1457,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 334
+        },
+        "url": "",
+        "username": "Battleprogynova",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

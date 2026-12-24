@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118342416516141056"
+      ],
+      "media_source_tweet_id": [
+        "2118342435449237994"
+      ]
+    },
+    "author_id": "1253292430792839174",
+    "conversation_id": "2118617842366992762",
+    "created_at": "2026-11-06T08:13:50.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T09:13:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118617842366992762"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1793493675458035712",
+          "start": 3,
+          "username": "juncitogx3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/muDvN02fAl",
+          "end": 52,
+          "expanded_url": "https://x.com/juncitogx3/status/2118342435449237994/video/1",
+          "media_key": "13_2118342416516141056",
+          "start": 29,
+          "url": "https://t.co/muDvN02fAl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118617842366992762",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118342416516141056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 223
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118342435449237994",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @juncitogx3: Good morning https://t.co/muDvN02fAl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11006,
+        "height": 970,
+        "media_key": "13_2118342416516141056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118342416516141056/img/AiMS7Rmr6_pQKKuK.jpg",
+        "public_metrics": {
+          "view_count": 9303
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118342416516141056/vid/avc1/320x430/Y-bUX7uW0MitLVas.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118342416516141056/vid/avc1/480x646/bTktmf6eWUo_enUw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118342416516141056/vid/avc1/720x970/hS2NEg7beQjzzg1N.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118342416516141056/pl/XJZ7qSSBOQaZhWAg.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118342416516141056"
+          ],
+          "media_source_tweet_id": [
+            "2118342435449237994"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "conversation_id": "2118617842366992762",
+        "created_at": "2026-11-06T08:13:50.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:13:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118617842366992762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1793493675458035712",
+              "start": 3,
+              "username": "juncitogx3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/muDvN02fAl",
+              "end": 52,
+              "expanded_url": "https://x.com/juncitogx3/status/2118342435449237994/video/1",
+              "media_key": "13_2118342416516141056",
+              "start": 29,
+              "url": "https://t.co/muDvN02fAl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118617842366992762",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118342416516141056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 223
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118342435449237994",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @juncitogx3: Good morning https://t.co/muDvN02fAl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118342416516141056"
+          ]
+        },
+        "author_id": "1793493675458035712",
+        "conversation_id": "2118342435449237994",
+        "created_at": "2026-11-05T13:59:28.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:59:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118342435449237994"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/muDvN02fAl",
+              "end": 36,
+              "expanded_url": "https://x.com/juncitogx3/status/2118342435449237994/video/1",
+              "media_key": "13_2118342416516141056",
+              "start": 13,
+              "url": "https://t.co/muDvN02fAl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118342435449237994",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118342416516141056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 391,
+          "impression_count": 21980,
+          "like_count": 2290,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 223
+        },
+        "reply_settings": "everyone",
+        "text": "Good morning https://t.co/muDvN02fAl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118617842366992762",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15396,
+          "following_count": 763,
+          "like_count": 95170,
+          "listed_count": 14,
+          "media_count": 944,
+          "tweet_count": 18919
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-23T04:06:44.000Z",
+        "description": "Match:@diegowo1700",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 6,
+                "username": "diegowo1700"
+              }
+            ]
+          }
+        },
+        "id": "1793493675458035712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118579746770452816",
+        "name": "Jun",
+        "pinned_tweet_id": "2007875318699507895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1793493675458035712/1793636668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117291680483201025/L9kSX-Yk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 429,
+          "like_count": 39967,
+          "listed_count": 2,
+          "media_count": 9769,
+          "tweet_count": 53284
+        },
+        "url": "",
+        "username": "juncitogx3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

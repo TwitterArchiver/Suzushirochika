@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2128801268529500175",
+    "created_at": "2026-12-04T12:09:49.000Z",
+    "display_text_range": [
+      13,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T13:09:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128824090819805282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1966987715590893568",
+          "start": 0,
+          "username": "TvT_Rakkaus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128824090819805282",
+    "in_reply_to_user_id": "1966987715590893568",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128822049087143948",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TvT_Rakkaus (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128822049087143948].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2128822049087143948",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2128822049087143948"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2128801268529500175",
+        "created_at": "2026-12-04T12:09:49.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:09:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128824090819805282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1966987715590893568",
+              "start": 0,
+              "username": "TvT_Rakkaus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128824090819805282",
+        "in_reply_to_user_id": "1966987715590893568",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128822049087143948",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TvT_Rakkaus (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128824090819805282",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15412,
+          "following_count": 760,
+          "like_count": 97132,
+          "listed_count": 14,
+          "media_count": 904,
+          "tweet_count": 19064
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-13T22:10:07.000Z",
+        "description": "Non-binary💛🤍💜🖤（she/he/they）\nFreedom as Capability｜LGBTQ+🏳️‍🌈🏳️‍⚧️\n里推：@R_CY2026",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 69,
+                "username": "R_CY2026"
+              }
+            ]
+          }
+        },
+        "id": "1966987715590893568",
+        "is_identity_verified": false,
+        "location": "☮ Peace · 🕊️ Freedom · ♡ Love",
+        "most_recent_tweet_id": "2128403655925870986",
+        "name": "声声笙声🏳️‍🌈🌹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966987715590893568/1795022972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128360164143353856/UEW8LP0Z_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 318,
+          "like_count": 20355,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 491
+        },
+        "url": "",
+        "username": "TvT_Rakkaus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

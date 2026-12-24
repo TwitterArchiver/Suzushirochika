@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107025379810746808",
+    "created_at": "2026-10-06T07:46:49.000Z",
+    "display_text_range": [
+      22,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T08:46:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107377021567521120"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1428246241822052353",
+          "start": 0,
+          "username": "User_Muyu"
+        },
+        {
+          "end": 21,
+          "id": "1457264775440728070",
+          "start": 11,
+          "username": "ksnk_riko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107377021567521120",
+    "in_reply_to_user_id": "1428246241822052353",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107306689716482548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@User_Muyu @ksnk_riko 暮雨可爱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107025379810746808",
+        "created_at": "2026-10-06T07:46:49.000Z",
+        "display_text_range": [
+          22,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:46:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107377021567521120"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1428246241822052353",
+              "start": 0,
+              "username": "User_Muyu"
+            },
+            {
+              "end": 21,
+              "id": "1457264775440728070",
+              "start": 11,
+              "username": "ksnk_riko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107377021567521120",
+        "in_reply_to_user_id": "1428246241822052353",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107306689716482548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@User_Muyu @ksnk_riko 暮雨可爱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1428246241822052353",
+        "conversation_id": "2107025379810746808",
+        "created_at": "2026-10-06T03:07:21.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107306689716482548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1457264775440728070",
+              "start": 0,
+              "username": "ksnk_riko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107306689716482548",
+        "in_reply_to_user_id": "1457264775440728070",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107287792124592474",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ksnk_riko 那我有一句话，那我呢那我呢那我呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107377021567521120",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15325,
+          "following_count": 756,
+          "like_count": 92624,
+          "listed_count": 14,
+          "media_count": 989,
+          "tweet_count": 18595
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-19T06:43:46.000Z",
+        "description": "已不再年轻",
+        "id": "1428246241822052353",
+        "is_identity_verified": false,
+        "location": "MIRAGE",
+        "most_recent_tweet_id": "2107306689716482548",
+        "name": "暮雨",
+        "pinned_tweet_id": "1525141676083122176",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1428246241822052353/1657813114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018258679204884481/dr8ShHuM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 117,
+          "like_count": 5147,
+          "listed_count": 2,
+          "media_count": 114,
+          "tweet_count": 429
+        },
+        "url": "",
+        "username": "User_Muyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-07T08:33:04.000Z",
+        "description": "一个徘徊在时空与间隙之间的幽灵，是需要神奇的汤药才能维系住自己魔法的，不称职的水魔法师呢。也并不擅长治疗魔法，所以不要太接近我哦",
+        "id": "1457264775440728070",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098230656564355440",
+        "name": "クスノキ•リコ",
+        "pinned_tweet_id": "2099413925553144186",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1457264775440728070/1639173469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102678635077664769/vYBSiMb8_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 76,
+          "like_count": 1555,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 1622
+        },
+        "url": "",
+        "username": "ksnk_riko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

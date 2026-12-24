@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107003460164177965",
+    "created_at": "2026-10-05T08:05:13.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:05:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107019264972693506"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2030021360785694720",
+          "start": 0,
+          "username": "iris0571"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107019264972693506",
+    "in_reply_to_user_id": "2030021360785694720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107003460164177965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iris0571 苦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107003460164177965",
+        "created_at": "2026-10-05T08:05:13.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:05:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107019264972693506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2030021360785694720",
+              "start": 0,
+              "username": "iris0571"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107019264972693506",
+        "in_reply_to_user_id": "2030021360785694720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107003460164177965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iris0571 苦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030021360785694720",
+        "conversation_id": "2107003460164177965",
+        "created_at": "2026-10-05T07:02:25.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:02:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107003460164177965"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107003460164177965",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要含服思诺思"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107019264972693506",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15328,
+          "following_count": 758,
+          "like_count": 92502,
+          "listed_count": 14,
+          "media_count": 987,
+          "tweet_count": 18572
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-06T20:44:15.000Z",
+        "description": "oder/🏳️‍🌈/bpd/偏执狂/🩸/🚬/tcc/安那其妈妈/长发男/许珀耳玻瑞亚游牧中/绝对自由者/@Lamort001/@doumaiNPS",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 52,
+                "username": "Lamort001"
+              },
+              {
+                "end": 73,
+                "start": 63,
+                "username": "doumaiNPS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lamort21218",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lamort21218",
+                "start": 0,
+                "url": "https://t.co/bvnIp0SXJS"
+              }
+            ]
+          }
+        },
+        "id": "2030021360785694720",
+        "is_identity_verified": false,
+        "location": "千高原",
+        "most_recent_tweet_id": "2107018802127143310",
+        "name": "la mort✝️",
+        "pinned_tweet_id": "2103391828166992210",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030021360785694720/1788745413",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105378501595648000/1hiAzsjH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 243,
+          "like_count": 5104,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 623
+        },
+        "url": "https://t.co/bvnIp0SXJS",
+        "username": "iris0571",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

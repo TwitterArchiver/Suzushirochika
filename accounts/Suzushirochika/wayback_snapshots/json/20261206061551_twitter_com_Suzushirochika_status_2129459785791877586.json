@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2129454942884946068",
+    "created_at": "2026-12-06T06:15:51.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:15:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129459785791877586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2030123031490875396",
+          "start": 0,
+          "username": "Haruukawaiiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129459785791877586",
+    "in_reply_to_user_id": "2030123031490875396",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129454942884946068",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Haruukawaiiii 小遥很卡瓦。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6175,
+        "height": 480,
+        "media_key": "13_2129454930604019712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129454930604019712/img/Ske_Q7MkLxUzC659.jpg",
+        "public_metrics": {
+          "view_count": 29
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129454930604019712/vid/avc1/404x270/26iIstqBDa51pX49.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129454930604019712/vid/avc1/540x360/1TDR1h7ioIxOPJpE.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129454930604019712/vid/avc1/720x480/b6JLfuCqyqnTT8TI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129454930604019712/pl/dZH4-MYonets8Kd4.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2129454942884946068",
+        "created_at": "2026-12-06T06:15:51.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:15:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129459785791877586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2030123031490875396",
+              "start": 0,
+              "username": "Haruukawaiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129459785791877586",
+        "in_reply_to_user_id": "2030123031490875396",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129454942884946068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Haruukawaiiii 小遥很卡瓦。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129454930604019712"
+          ]
+        },
+        "author_id": "2030123031490875396",
+        "conversation_id": "2129454942884946068",
+        "created_at": "2026-12-06T05:56:36.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:56:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129454942884946068"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jEAaxcXtI8",
+              "end": 32,
+              "expanded_url": "https://x.com/Haruukawaiiii/status/2129454942884946068/video/1",
+              "media_key": "13_2129454930604019712",
+              "start": 9,
+              "url": "https://t.co/jEAaxcXtI8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129454942884946068",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129454930604019712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "我的帽子很卡瓦。 https://t.co/jEAaxcXtI8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129459785791877586",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15417,
+          "following_count": 760,
+          "like_count": 97195,
+          "listed_count": 14,
+          "media_count": 904,
+          "tweet_count": 19076
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T03:27:15.000Z",
+        "description": "†升天†\n\n不加任何墙外联系方式\n要永远幸福下去哦，无论是谁，无论在哪。",
+        "id": "2030123031490875396",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129455824707965100",
+        "name": "遥",
+        "pinned_tweet_id": "2123725170041094475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030123031490875396/1788701471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089413446882529280/IKbHnV6Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1331,
+          "following_count": 144,
+          "like_count": 2439,
+          "listed_count": 6,
+          "media_count": 70,
+          "tweet_count": 838
+        },
+        "url": "",
+        "username": "Haruukawaiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

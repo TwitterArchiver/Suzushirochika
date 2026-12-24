@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2106938442806653220",
+    "created_at": "2026-10-05T17:12:53.000Z",
+    "display_text_range": [
+      15,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T18:12:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107157089613488400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1929526459661721600",
+          "start": 0,
+          "username": "Chchenhao0129"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107157089613488400",
+    "in_reply_to_user_id": "1929526459661721600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106938442806653220",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chchenhao0129 之前好歹是被开除国籍，现在直接被开除人籍了吗（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2106938442806653220",
+        "created_at": "2026-10-05T17:12:53.000Z",
+        "display_text_range": [
+          15,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:12:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107157089613488400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1929526459661721600",
+              "start": 0,
+              "username": "Chchenhao0129"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107157089613488400",
+        "in_reply_to_user_id": "1929526459661721600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106938442806653220",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chchenhao0129 之前好歹是被开除国籍，现在直接被开除人籍了吗（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929526459661721600",
+        "conversation_id": "2106938442806653220",
+        "created_at": "2026-10-05T02:44:04.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T03:44:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106938442806653220"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106938442806653220",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11001,
+          "like_count": 11,
+          "quote_count": 9,
+          "reply_count": 31,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近观察到一个现象：凡是用「   」当引号用的\n\n那基本就是AI生成的文章无疑了，谁tm打字用这个当引号啊\n\n小学老师应该没教，敲键盘也应该没这个习惯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107157089613488400",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15323,
+          "following_count": 758,
+          "like_count": 92567,
+          "listed_count": 14,
+          "media_count": 988,
+          "tweet_count": 18588
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-02T13:12:37.000Z",
+        "description": "06年｜AI连续创业者\n用 AI 做工作流和产品，累计变现五位数\n分享实践与复盘｜欢迎交流投稿\nHardy Tasks、Hardy Skill 开源作者👇\ngithub项目：https://t.co/ZseXNRTjRJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/hardychen-19",
+                "end": 110,
+                "expanded_url": "https://github.com/hardychen-19",
+                "start": 87,
+                "url": "https://t.co/ZseXNRTjRJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hardy-ai-lab.top",
+                "end": 23,
+                "expanded_url": "http://hardy-ai-lab.top",
+                "start": 0,
+                "url": "https://t.co/SkUELMJxlV"
+              }
+            ]
+          }
+        },
+        "id": "1929526459661721600",
+        "is_identity_verified": false,
+        "location": "wu han",
+        "most_recent_tweet_id": "2107155890822684880",
+        "name": "Hardy Chen",
+        "pinned_tweet_id": "2106257023910441081",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929526459661721600/1790666387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104833492974813184/xW3uc0rj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2036,
+          "following_count": 465,
+          "like_count": 1995,
+          "listed_count": 8,
+          "media_count": 63,
+          "tweet_count": 1383
+        },
+        "url": "https://t.co/SkUELMJxlV",
+        "username": "Chchenhao0129",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

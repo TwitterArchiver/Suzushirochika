@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2110259050109894973",
+    "created_at": "2026-10-14T08:25:47.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T09:25:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110285929239978359"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2100238808730267648",
+          "start": 0,
+          "username": "pe8k2b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110285929239978359",
+    "in_reply_to_user_id": "2100238808730267648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110280509595234660",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pe8k2b 对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2110259050109894973",
+        "created_at": "2026-10-14T08:25:47.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T09:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110285929239978359"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2100238808730267648",
+              "start": 0,
+              "username": "pe8k2b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110285929239978359",
+        "in_reply_to_user_id": "2100238808730267648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110280509595234660",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pe8k2b 对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100238808730267648",
+        "conversation_id": "2110259050109894973",
+        "created_at": "2026-10-14T08:04:15.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T09:04:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110280509595234660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110280509595234660",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110259050109894973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 豪！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110285929239978359",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15376,
+          "following_count": 760,
+          "like_count": 93509,
+          "listed_count": 14,
+          "media_count": 937,
+          "tweet_count": 18735
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-16T15:02:46.000Z",
+        "description": "喜欢病娇，纯爱，欢迎来找我玩\n欢迎匿名提问https://t.co/S08rW3cTls\n本总帅永存在此",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzzz95549",
+                "end": 44,
+                "expanded_url": "https://ngl.link/zzzz95549",
+                "start": 21,
+                "url": "https://t.co/S08rW3cTls"
+              }
+            ]
+          }
+        },
+        "id": "2100238808730267648",
+        "is_identity_verified": false,
+        "location": "未知",
+        "most_recent_tweet_id": "2110280509595234660",
+        "name": "夏亚阿兹纳布尔",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100238808730267648/1790660542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104808765749129216/2qi93z9d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 122,
+          "like_count": 902,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 449
+        },
+        "url": "",
+        "username": "pe8k2b",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

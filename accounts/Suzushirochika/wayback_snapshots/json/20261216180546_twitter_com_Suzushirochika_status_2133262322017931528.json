@@ -1,0 +1,168 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133251985269014589",
+    "created_at": "2026-12-16T18:05:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T19:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133262322017931528"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2133262322017931528",
+    "in_reply_to_user_id": "1253292430792839174",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133259940634759518",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看上去是没有什么好的办法。没有一种方法是让糟糕的我的思维模式去改变的，这个东西就是我自己本身。像是去过分打扰、产生依赖这些也都是我自己。有自由意志的话，这个问题就不是什么困难甚至无解的。那就是一个换档器，有了它我就可以选择不抑郁，可以选择一个精妙的思维模式，也可以选择不自由，就像"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133251985269014589",
+        "created_at": "2026-12-16T18:05:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T19:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133262322017931528"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133262322017931528",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133259940634759518",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看上去是没有什么好的办法。没有一种方法是让糟糕的我的思维模式去改变的，这个东西就是我自己本身。像是去过分打扰、产生依赖这些也都是我自己。有自由意志的话，这个问题就不是什么困难甚至无解的。那就是一个换档器，有了它我就可以选择不抑郁，可以选择一个精妙的思维模式，也可以选择不自由，就像"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133251985269014589",
+        "created_at": "2026-12-16T17:56:18.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:56:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133259940634759518"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133259940634759518",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133257778986930526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果一种秩序在运行时可以循环，秩序内部的小小的一个个的不可再分的这个东西，它是自由的吗？它可以判断秩序的好或坏吗？怎么证明它认定的好，它’也给出同样的答案？如果哪怕仅有一个小东西可以触及秩序运行，它有行为能够摧毁这个看上去优良的循环，是真的可以实现的吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133262322017931528",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15431,
+          "following_count": 761,
+          "like_count": 97969,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19210
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

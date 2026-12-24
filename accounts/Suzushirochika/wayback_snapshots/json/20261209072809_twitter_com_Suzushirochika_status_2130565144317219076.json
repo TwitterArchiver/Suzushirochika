@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2130300563183349846",
+    "created_at": "2026-12-09T07:28:09.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T08:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130565144317219076"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2082023305910079488",
+          "start": 0,
+          "username": "chratus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130565144317219076",
+    "in_reply_to_user_id": "2082023305910079488",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130300563183349846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chratus 摸摸…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2130300563183349846",
+        "created_at": "2026-12-09T07:28:09.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130565144317219076"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2082023305910079488",
+              "start": 0,
+              "username": "chratus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130565144317219076",
+        "in_reply_to_user_id": "2082023305910079488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130300563183349846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chratus 摸摸…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082023305910079488",
+        "conversation_id": "2130300563183349846",
+        "created_at": "2026-12-08T13:56:47.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:56:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130300563183349846"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130300563183349846",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 493,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好討厭啊我的頭髮被剪的基本什麼也不剩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130565144317219076",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15424,
+          "following_count": 761,
+          "like_count": 97331,
+          "listed_count": 14,
+          "media_count": 904,
+          "tweet_count": 19098
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T08:43:38.000Z",
+        "description": "♪☆ Wonderhoiiiii~☆♪",
+        "id": "2082023305910079488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130562010022903831",
+        "name": "❄️",
+        "pinned_tweet_id": "2130317816570298395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082023305910079488/1794584858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121266999309606912/rVXN4Cen_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 95,
+          "like_count": 1986,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 877
+        },
+        "url": "",
+        "username": "chratus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

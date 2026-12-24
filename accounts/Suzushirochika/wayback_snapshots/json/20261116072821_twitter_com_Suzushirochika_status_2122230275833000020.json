@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2121938072254419061",
+    "created_at": "2026-11-16T07:28:21.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:28:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122230275833000020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1389579464770670593",
+          "start": 0,
+          "username": "lbc93041736"
+        },
+        {
+          "end": 28,
+          "id": "1383940842239381510",
+          "start": 13,
+          "username": "Kitsunetenchou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122230275833000020",
+    "in_reply_to_user_id": "1389579464770670593",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122220962703917325",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lbc93041736 @Kitsunetenchou 狗子"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122220953992400896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOktrGbkAAo5DF.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2121938072254419061",
+        "created_at": "2026-11-16T07:28:21.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122230275833000020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1389579464770670593",
+              "start": 0,
+              "username": "lbc93041736"
+            },
+            {
+              "end": 28,
+              "id": "1383940842239381510",
+              "start": 13,
+              "username": "Kitsunetenchou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122230275833000020",
+        "in_reply_to_user_id": "1389579464770670593",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122220962703917325",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lbc93041736 @Kitsunetenchou 狗子"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122220953992400896"
+          ]
+        },
+        "author_id": "1389579464770670593",
+        "conversation_id": "2121938072254419061",
+        "created_at": "2026-11-16T06:51:21.000Z",
+        "display_text_range": [
+          32,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:51:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122220962703917325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1383940842239381510",
+              "start": 0,
+              "username": "Kitsunetenchou"
+            },
+            {
+              "end": 31,
+              "id": "1253292430792839174",
+              "start": 16,
+              "username": "Suzushirochika"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dhPVeWeEyN",
+              "end": 59,
+              "expanded_url": "https://x.com/lbc93041736/status/2122220962703917325/photo/1",
+              "media_key": "3_2122220953992400896",
+              "start": 36,
+              "url": "https://t.co/dhPVeWeEyN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122220962703917325",
+        "in_reply_to_user_id": "1383940842239381510",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122220953992400896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121989712223314054",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kitsunetenchou @Suzushirochika 跟一个 https://t.co/dhPVeWeEyN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122230275833000020",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15410,
+          "following_count": 762,
+          "like_count": 95891,
+          "listed_count": 14,
+          "media_count": 896,
+          "tweet_count": 18908
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-04T13:55:47.000Z",
+        "description": "就当我是个哈士奇，不犯二不拆家老家不是西伯利亚会芜芜的叫，喜欢看点好康的，毕竟是个狗所以有时候不干人事，会叼走东西。喜欢刀。见到什么都先尝尝。因为成精了所以可以吃巧克力等普通狗狗吃不了的食物",
+        "id": "1389579464770670593",
+        "is_identity_verified": false,
+        "location": "重云斋",
+        "most_recent_tweet_id": "2122220962703917325",
+        "name": "husky-",
+        "pinned_tweet_id": "1628408078956916736",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1389579464770670593/1668050937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1628007699161165824/G0TNwp4J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 312,
+          "following_count": 336,
+          "like_count": 103566,
+          "listed_count": 6,
+          "media_count": 1519,
+          "tweet_count": 46218
+        },
+        "url": "",
+        "username": "lbc93041736",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-19T00:30:40.000Z",
+        "description": "赛博极乐ing/静候天机/烟鬼/电脑配件零售商（好友特价日常）/亞空間生物/Waaagh!!/厌恶键政仔，跳脸会B/tl大清洗中..../🚪=15x LEDX/15x Defib/100x 闪耀世界医药/受狐喜爱的兔叽 @0xo_snow \n/陷入沉思",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 110,
+                "username": "0xo_snow"
+              }
+            ]
+          }
+        },
+        "id": "1383940842239381510",
+        "is_identity_verified": false,
+        "location": "亚空间",
+        "most_recent_tweet_id": "2121989712223314054",
+        "name": "狐店長🦴「赛博极乐狐」",
+        "pinned_tweet_id": "1910998726098690411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1383940842239381510/1778421124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082742635954118656/7xaGMOfh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2847,
+          "following_count": 918,
+          "like_count": 124298,
+          "listed_count": 20,
+          "media_count": 13542,
+          "tweet_count": 106256
+        },
+        "url": "",
+        "username": "Kitsunetenchou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

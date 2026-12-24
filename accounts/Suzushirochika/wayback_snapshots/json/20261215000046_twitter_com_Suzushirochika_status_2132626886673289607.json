@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2132434315590156663",
+    "created_at": "2026-12-15T00:00:46.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T01:00:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132626886673289607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "183169290",
+          "start": 0,
+          "username": "ling0322"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132626886673289607",
+    "in_reply_to_user_id": "183169290",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132586733674070241",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ling0322 ~~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2132434315590156663",
+        "created_at": "2026-12-15T00:00:46.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T01:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132626886673289607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "183169290",
+              "start": 0,
+              "username": "ling0322"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132626886673289607",
+        "in_reply_to_user_id": "183169290",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132586733674070241",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ling0322 ~~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "183169290",
+        "conversation_id": "2132434315590156663",
+        "created_at": "2026-12-14T21:21:13.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:21:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132586733674070241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132586733674070241",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132434315590156663",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 这搭配好赞"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132626886673289607",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15429,
+          "following_count": 760,
+          "like_count": 97816,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19182
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-26T09:27:33.000Z",
+        "description": "LOVE~远子学姐/数学学渣/手残党/喵~/卖萌能力似乎下降了/NLP/Python/C++/战斗力只有5",
+        "id": "183169290",
+        "is_identity_verified": false,
+        "location": "Redmond, WA",
+        "most_recent_tweet_id": "2132601498668609596",
+        "name": "要优雅不要污的零",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/183169290/1446124364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1358377317282680835/wS3aSLzn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3014,
+          "following_count": 2237,
+          "like_count": 4589,
+          "listed_count": 56,
+          "media_count": 583,
+          "tweet_count": 32404
+        },
+        "url": "",
+        "username": "ling0322",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

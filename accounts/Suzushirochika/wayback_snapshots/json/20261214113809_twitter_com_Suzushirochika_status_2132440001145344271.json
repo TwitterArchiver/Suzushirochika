@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2132434315590156663",
+    "created_at": "2026-12-14T11:38:09.000Z",
+    "display_text_range": [
+      14,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T12:38:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132440001145344271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2098600331265683456",
+          "start": 0,
+          "username": "_digitalward"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132440001145344271",
+    "in_reply_to_user_id": "2098600331265683456",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132436228343804023",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_digitalward (⁠*⁠´⁠ω⁠｀⁠*⁠)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2132434315590156663",
+        "created_at": "2026-12-14T11:38:09.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:38:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132440001145344271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2098600331265683456",
+              "start": 0,
+              "username": "_digitalward"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132440001145344271",
+        "in_reply_to_user_id": "2098600331265683456",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132436228343804023",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_digitalward (⁠*⁠´⁠ω⁠｀⁠*⁠)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098600331265683456",
+        "conversation_id": "2132434315590156663",
+        "created_at": "2026-12-14T11:23:10.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:23:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132436228343804023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1253292430792839174",
+              "start": 0,
+              "username": "Suzushirochika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132436228343804023",
+        "in_reply_to_user_id": "1253292430792839174",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132434315590156663",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suzushirochika 萌之萌之"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132440001145344271",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15425,
+          "following_count": 760,
+          "like_count": 97783,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19172
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T02:32:34.000Z",
+        "description": "✚ ID | 電子療養室 天使00号໒꒱\nロプ（Ropu）icon: @moonmyx_\n水色医療 X 電子天使 X 無機質\n淡い電子世界で生息中… よろしく...",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 35,
+                "username": "moonmyx_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "SystemOnline.IO",
+                "end": 23,
+                "expanded_url": "http://SystemOnline.IO",
+                "start": 0,
+                "url": "https://t.co/rx3yMktYNc"
+              }
+            ]
+          }
+        },
+        "id": "2098600331265683456",
+        "is_identity_verified": false,
+        "location": "透明な記憶を保存する場所。",
+        "most_recent_tweet_id": "2132439876993958328",
+        "name": "電子療養室 ໒꒱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098600331265683456/1795636779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126698627087396864/9p3iNM16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 359,
+          "like_count": 993,
+          "listed_count": 1,
+          "media_count": 101,
+          "tweet_count": 1139
+        },
+        "url": "https://t.co/rx3yMktYNc",
+        "username": "_digitalward",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

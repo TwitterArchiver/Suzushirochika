@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2110948608602419260",
+    "created_at": "2026-10-16T10:15:40.000Z",
+    "display_text_range": [
+      16,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:15:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111038357379948569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1741463525879353344",
+          "start": 0,
+          "username": "hanhanjiangovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111038357379948569",
+    "in_reply_to_user_id": "1741463525879353344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110948608602419260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hanhanjiangovo 21世纪最伟大的蓝屏"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2110948586452398081",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuYjhqbsAEzDp2.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2110948608602419260",
+        "created_at": "2026-10-16T10:15:40.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:15:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111038357379948569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1741463525879353344",
+              "start": 0,
+              "username": "hanhanjiangovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111038357379948569",
+        "in_reply_to_user_id": "1741463525879353344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110948608602419260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hanhanjiangovo 21世纪最伟大的蓝屏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110948586452398081"
+          ]
+        },
+        "author_id": "1741463525879353344",
+        "conversation_id": "2110948608602419260",
+        "created_at": "2026-10-16T04:19:02.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:19:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110948608602419260"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/50MG5REuaI",
+              "end": 48,
+              "expanded_url": "https://x.com/hanhanjiangovo/status/2110948608602419260/photo/1",
+              "media_key": "3_2110948586452398081",
+              "start": 25,
+              "url": "https://t.co/50MG5REuaI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110948608602419260",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110948586452398081"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 5885,
+          "like_count": 823,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "電腦藍屏的時候卡在桌面壁紙了……意外地好帥（?） https://t.co/50MG5REuaI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111038357379948569",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15386,
+          "following_count": 759,
+          "like_count": 93797,
+          "listed_count": 14,
+          "media_count": 937,
+          "tweet_count": 18779
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-31T14:17:22.000Z",
+        "description": "VOCALOID愛好者，正在努力創作自己喜愛的東西🎨\n最喜歡的歌姬是miku✨\n最喜歡的P主是DECO*27。\n還有許許多多的P主我也非常喜歡💖喜歡每一位為VOCALOID認真創作的作者。\n接受影片剪輯、插圖委託✍️。歡迎通關私訊聯繫我。\n若能和各位喜愛VOCALOID文化的愛好者有更多交流，我會非常開心🤝",
+        "id": "1741463525879353344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111037047939219893",
+        "name": "hanhanjiang",
+        "pinned_tweet_id": "2078304049926193375",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741463525879353344/1781603855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079207424872083457/PgMUVAs8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 176,
+          "like_count": 624,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 79
+        },
+        "url": "",
+        "username": "hanhanjiangovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

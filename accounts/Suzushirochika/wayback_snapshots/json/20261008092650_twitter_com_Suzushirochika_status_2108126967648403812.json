@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2108112858483675470",
+    "created_at": "2026-10-08T09:26:50.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:26:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108126967648403812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2102428749451210752",
+          "start": 0,
+          "username": "LovelyPiggy_21"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108126967648403812",
+    "in_reply_to_user_id": "2102428749451210752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108112858483675470",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LovelyPiggy_21 烤冷面我吃吃吃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2108112845250674688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGFdqeawAA5sIz.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2108112858483675470",
+        "created_at": "2026-10-08T09:26:50.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:26:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108126967648403812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2102428749451210752",
+              "start": 0,
+              "username": "LovelyPiggy_21"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108126967648403812",
+        "in_reply_to_user_id": "2102428749451210752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108112858483675470",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LovelyPiggy_21 烤冷面我吃吃吃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108112845250674688"
+          ]
+        },
+        "author_id": "2102428749451210752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108112858483675470",
+        "created_at": "2026-10-08T08:30:46.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:30:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108112858483675470"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ac5892LVnM",
+              "end": 30,
+              "expanded_url": "https://x.com/LovelyPiggy_21/status/2108112858483675470/photo/1",
+              "media_key": "3_2108112845250674688",
+              "start": 7,
+              "url": "https://t.co/ac5892LVnM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108112858483675470",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108112845250674688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "转型做吃播吧 https://t.co/ac5892LVnM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108126967648403812",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15333,
+          "following_count": 757,
+          "like_count": 92957,
+          "listed_count": 14,
+          "media_count": 991,
+          "tweet_count": 18660
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T16:05:28.000Z",
+        "description": "小祝\n ͜ ◞ ୨୧ ◟ ͜ ◞ ꒰ ♡ ꒱ ◟ ͜ ◞ ୨୧ ◟ ͜\n不扩列 专心经营自己的糖式生活\n不喜欢的人直接拉黑。",
+        "id": "2102428749451210752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108112858483675470",
+        "name": "一纸小祝",
+        "pinned_tweet_id": "2105849338559857117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102428749451210752/1790174019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102429248179109888/4atdW1hV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 28,
+          "like_count": 179,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 70
+        },
+        "url": "",
+        "username": "LovelyPiggy_21",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

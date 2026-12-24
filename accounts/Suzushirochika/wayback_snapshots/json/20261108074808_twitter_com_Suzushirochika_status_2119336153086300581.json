@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2119318732610945408",
+    "created_at": "2026-11-08T07:48:08.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:48:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119336153086300581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1796471454839816192",
+          "start": 0,
+          "username": "yuanyilingyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119336153086300581",
+    "in_reply_to_user_id": "1796471454839816192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119318732610945408",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuanyilingyi 绫波萌萌"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2119318699685638144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlVIPSa8AAzWpO.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2119318732610945408",
+        "created_at": "2026-11-08T07:48:08.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:48:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119336153086300581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1796471454839816192",
+              "start": 0,
+              "username": "yuanyilingyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119336153086300581",
+        "in_reply_to_user_id": "1796471454839816192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119318732610945408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuanyilingyi 绫波萌萌"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119318699685638144"
+          ]
+        },
+        "author_id": "1796471454839816192",
+        "conversation_id": "2119318732610945408",
+        "created_at": "2026-11-08T06:38:55.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:38:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119318732610945408"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BSko0RBjF9",
+              "end": 73,
+              "expanded_url": "https://x.com/yuanyilingyi/status/2119318732610945408/photo/1",
+              "media_key": "3_2119318699685638144",
+              "start": 50,
+              "url": "https://t.co/BSko0RBjF9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119318732610945408",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119318699685638144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 832,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "指挥官让绫波穿上了婚纱就想看这些？远远不够，指挥官吃这么清淡，绫波可不同意，要让指挥官吃点好的才行 https://t.co/BSko0RBjF9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119336153086300581",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15393,
+          "following_count": 764,
+          "like_count": 95281,
+          "listed_count": 14,
+          "media_count": 946,
+          "tweet_count": 18933
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-31T09:19:29.000Z",
+        "description": "永远18岁✨｜含糖｜清水日常推✨｜互fo私信喵，fo会查成分回关｜转生版｜喜欢一切可爱的事物🎉",
+        "id": "1796471454839816192",
+        "is_identity_verified": false,
+        "location": "距离你10米",
+        "most_recent_tweet_id": "2119318732610945408",
+        "name": "纟夌🍀",
+        "pinned_tweet_id": "2076886094776574354",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1796471454839816192/1783578961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106399387467567104/I-ijMhFA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7257,
+          "following_count": 926,
+          "like_count": 6196,
+          "listed_count": 13,
+          "media_count": 132,
+          "tweet_count": 2130
+        },
+        "url": "",
+        "username": "yuanyilingyi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

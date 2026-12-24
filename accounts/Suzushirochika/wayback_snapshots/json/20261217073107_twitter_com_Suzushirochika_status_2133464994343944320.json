@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133255735454937390",
+    "created_at": "2026-12-17T07:31:07.000Z",
+    "display_text_range": [
+      13,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T08:31:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133464994343944320"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 149,
+          "start": 142,
+          "tag": "maimai"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1603816304133083136",
+          "start": 0,
+          "username": "ATRI1145142"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133464994343944320",
+    "in_reply_to_user_id": "1603816304133083136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133255735454937390",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ATRI1145142 刚刚跟你拼机的那个男的是谁？\n我不是早就警告过你不要乱跟别人拼机了吗？为什么你还是不听我的？你知道我每天选了恋爱裁判等你有多难受吗？你为什么不来找我？是因为你喜欢玩14+堆分吗？你嫌我只会打12了？还是觉得下埋很无聊？总是越级觉得我很烦？我明明已经很努力了 #maimai"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2133255669683998720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrYuqaaUAAUTsf.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2133255684355739650",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrYvhEbUAIE4On.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2133255705062952960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrYwuNaUAA9MVt.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2133255721219391488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrYxqZaAAAzAwA.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133255735454937390",
+        "created_at": "2026-12-17T07:31:07.000Z",
+        "display_text_range": [
+          13,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T08:31:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133464994343944320"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 149,
+              "start": 142,
+              "tag": "maimai"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1603816304133083136",
+              "start": 0,
+              "username": "ATRI1145142"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133464994343944320",
+        "in_reply_to_user_id": "1603816304133083136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133255735454937390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ATRI1145142 刚刚跟你拼机的那个男的是谁？\n我不是早就警告过你不要乱跟别人拼机了吗？为什么你还是不听我的？你知道我每天选了恋爱裁判等你有多难受吗？你为什么不来找我？是因为你喜欢玩14+堆分吗？你嫌我只会打12了？还是觉得下埋很无聊？总是越级觉得我很烦？我明明已经很努力了 #maimai"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133255669683998720",
+            "3_2133255684355739650",
+            "3_2133255705062952960",
+            "3_2133255721219391488"
+          ]
+        },
+        "author_id": "1603816304133083136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133255735454937390",
+        "created_at": "2026-12-16T17:39:35.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133255735454937390"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 136,
+              "start": 129,
+              "tag": "maimai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/j3duh8seM6",
+              "end": 160,
+              "expanded_url": "https://x.com/ATRI1145142/status/2133255735454937390/photo/1",
+              "media_key": "3_2133255669683998720",
+              "start": 137,
+              "url": "https://t.co/j3duh8seM6"
+            },
+            {
+              "display_url": "pic.x.com/j3duh8seM6",
+              "end": 160,
+              "expanded_url": "https://x.com/ATRI1145142/status/2133255735454937390/photo/2",
+              "media_key": "3_2133255684355739650",
+              "start": 137,
+              "url": "https://t.co/j3duh8seM6"
+            },
+            {
+              "display_url": "pic.x.com/j3duh8seM6",
+              "end": 160,
+              "expanded_url": "https://x.com/ATRI1145142/status/2133255735454937390/photo/3",
+              "media_key": "3_2133255705062952960",
+              "start": 137,
+              "url": "https://t.co/j3duh8seM6"
+            },
+            {
+              "display_url": "pic.x.com/j3duh8seM6",
+              "end": 160,
+              "expanded_url": "https://x.com/ATRI1145142/status/2133255735454937390/photo/4",
+              "media_key": "3_2133255721219391488",
+              "start": 137,
+              "url": "https://t.co/j3duh8seM6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133255735454937390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133255669683998720"
+          },
+          {
+            "media_key": "3_2133255684355739650"
+          },
+          {
+            "media_key": "3_2133255705062952960"
+          },
+          {
+            "media_key": "3_2133255721219391488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1212,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚刚跟你拼机的那个男的是谁？\n我不是早就警告过你不要乱跟别人拼机了吗？为什么你还是不听我的？你知道我每天选了恋爱裁判等你有多难受吗？你为什么不来找我？是因为你喜欢玩14+堆分吗？你嫌我只会打12了？还是觉得下埋很无聊？总是越级觉得我很烦？我明明已经很努力了 #maimai https://t.co/j3duh8seM6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133464994343944320",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15429,
+          "following_count": 761,
+          "like_count": 97992,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19212
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-16T18:16:26.000Z",
+        "description": "喜歡飛鳥湊",
+        "id": "1603816304133083136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133255735454937390",
+        "name": "Minato",
+        "pinned_tweet_id": "2082045191566114999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1603816304133083136/1775845706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125933432886951936/d8m2HKiv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 189,
+          "like_count": 747,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "ATRI1145142",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

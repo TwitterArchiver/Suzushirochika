@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2111022701242359867",
+    "created_at": "2026-10-16T10:16:10.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:16:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111038482613469432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "4827701473",
+          "start": 0,
+          "username": "real_arlia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111038482613469432",
+    "in_reply_to_user_id": "4827701473",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111022701242359867",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@real_arlia 生日快乐～"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111022701242359867].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111022701242359867",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111022701242359867"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2111022701242359867",
+        "created_at": "2026-10-16T10:16:10.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:16:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111038482613469432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "4827701473",
+              "start": 0,
+              "username": "real_arlia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111038482613469432",
+        "in_reply_to_user_id": "4827701473",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111022701242359867",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@real_arlia 生日快乐～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111038482613469432",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15386,
+          "following_count": 759,
+          "like_count": 93798,
+          "listed_count": 14,
+          "media_count": 937,
+          "tweet_count": 18780
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-28T23:24:41.000Z",
+        "description": "MTF🏳️‍⚧️（含糖）｜叫我Arlia就可以啦～｜自己想发的东西不是很多，通常活跃在各大评论区｜风向总是会变的，总有一天会吹向更加光明的地方｜超级超级可爱的姐姐：澪姐姐@Natsusorami_pro",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 85,
+                "username": "Natsusorami_pro"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nya.one/@arlia",
+                "end": 23,
+                "expanded_url": "https://nya.one/@arlia",
+                "start": 0,
+                "url": "https://t.co/mSeKN5HMZT"
+              }
+            ]
+          }
+        },
+        "id": "4827701473",
+        "is_identity_verified": false,
+        "location": "迦勒底 南极洲",
+        "most_recent_tweet_id": "2011249455077736816",
+        "name": "Arlia Étoile🇹🇼",
+        "pinned_tweet_id": "1535480570771148800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4827701473/1628823290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010937639621574658/d1q2S1qE_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 979,
+          "following_count": 832,
+          "like_count": 78827,
+          "listed_count": 4,
+          "media_count": 613,
+          "tweet_count": 15325
+        },
+        "url": "https://t.co/mSeKN5HMZT",
+        "username": "real_arlia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123962208430501888"
+      ],
+      "media_source_tweet_id": [
+        "2123965490863411248"
+      ]
+    },
+    "author_id": "1253292430792839174",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2124156877907083476",
+    "created_at": "2026-11-21T15:03:59.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:03:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124156877907083476"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 33,
+          "tag": "cosplay"
+        },
+        {
+          "end": 45,
+          "start": 42,
+          "tag": "千夏"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1773607526728413184",
+          "start": 3,
+          "username": "xiangcao_jiang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oYzD4qjtFE",
+          "end": 69,
+          "expanded_url": "https://x.com/xiangcao_jiang/status/2123965490863411248/photo/1",
+          "media_key": "3_2123962208430501888",
+          "start": 46,
+          "url": "https://t.co/oYzD4qjtFE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124156877907083476",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123962208430501888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123965490863411248",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiangcao_jiang: 😇老实工作，很枯燥吧~\n\n#cosplay #千夏 https://t.co/oYzD4qjtFE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123962208430501888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnUYBXasAAJfLv.jpg",
+        "width": 1535
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123962208430501888"
+          ],
+          "media_source_tweet_id": [
+            "2123965490863411248"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2124156877907083476",
+        "created_at": "2026-11-21T15:03:59.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:03:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124156877907083476"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 33,
+              "tag": "cosplay"
+            },
+            {
+              "end": 45,
+              "start": 42,
+              "tag": "千夏"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1773607526728413184",
+              "start": 3,
+              "username": "xiangcao_jiang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oYzD4qjtFE",
+              "end": 69,
+              "expanded_url": "https://x.com/xiangcao_jiang/status/2123965490863411248/photo/1",
+              "media_key": "3_2123962208430501888",
+              "start": 46,
+              "url": "https://t.co/oYzD4qjtFE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124156877907083476",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123962208430501888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123965490863411248",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiangcao_jiang: 😇老实工作，很枯燥吧~\n\n#cosplay #千夏 https://t.co/oYzD4qjtFE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123962208430501888"
+          ]
+        },
+        "author_id": "1773607526728413184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123965490863411248",
+        "created_at": "2026-11-21T02:23:29.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T03:23:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123965490863411248"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 13,
+              "tag": "cosplay"
+            },
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "千夏"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oYzD4qjtFE",
+              "end": 49,
+              "expanded_url": "https://x.com/xiangcao_jiang/status/2123965490863411248/photo/1",
+              "media_key": "3_2123962208430501888",
+              "start": 26,
+              "url": "https://t.co/oYzD4qjtFE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123965490863411248",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123962208430501888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 260,
+          "impression_count": 18260,
+          "like_count": 2292,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "😇老实工作，很枯燥吧~\n\n#cosplay #千夏 https://t.co/oYzD4qjtFE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124156877907083476",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15395,
+          "following_count": 757,
+          "like_count": 96415,
+          "listed_count": 14,
+          "media_count": 900,
+          "tweet_count": 18958
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-29T07:06:23.000Z",
+        "description": "小萝莉一枚（bushi）/cos糕手（bushi）作品可以转载，但请标明出处，欢迎来找主包扩列，最后~\n꒰ঌ(⸝⸝ ↀ ᯅ ↀ⸝⸝)໒꒱   (求~求大家灌注！)",
+        "id": "1773607526728413184",
+        "is_identity_verified": false,
+        "location": "广东",
+        "most_recent_tweet_id": "2123965490863411248",
+        "name": "香草酱(ᗜ ˰ ᗜ)",
+        "pinned_tweet_id": "2113538109023678712",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773607526728413184/1749980792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016534919598465025/eJlOjCWZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9862,
+          "following_count": 107,
+          "like_count": 3061,
+          "listed_count": 22,
+          "media_count": 116,
+          "tweet_count": 1216
+        },
+        "url": "",
+        "username": "xiangcao_jiang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

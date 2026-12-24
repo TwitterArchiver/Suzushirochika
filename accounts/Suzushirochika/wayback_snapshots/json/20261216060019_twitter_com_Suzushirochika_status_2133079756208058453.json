@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2133077895182754124",
+    "created_at": "2026-12-16T06:00:19.000Z",
+    "display_text_range": [
+      15,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T07:00:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133079756208058453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1442362841193795593",
+          "start": 0,
+          "username": "kusunoki_riko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133079756208058453",
+    "in_reply_to_user_id": "1442362841193795593",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133077895182754124",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kusunoki_riko 你认为什么在道德上是可接受的\n🟩堕胎\n🟧安乐死\n🟩同性恋\n🟩性别转换\n🟧色情制品\n🟩离婚\n🟩避孕药\n🟩婚前性行为\n🟧多元恋爱\n🟥赌博\n🟧死刑\n🟩动物实验\n🟥克隆（人）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2133077895182754124",
+        "created_at": "2026-12-16T06:00:19.000Z",
+        "display_text_range": [
+          15,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T07:00:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133079756208058453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1442362841193795593",
+              "start": 0,
+              "username": "kusunoki_riko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133079756208058453",
+        "in_reply_to_user_id": "1442362841193795593",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133077895182754124",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kusunoki_riko 你认为什么在道德上是可接受的\n🟩堕胎\n🟧安乐死\n🟩同性恋\n🟩性别转换\n🟧色情制品\n🟩离婚\n🟩避孕药\n🟩婚前性行为\n🟧多元恋爱\n🟥赌博\n🟧死刑\n🟩动物实验\n🟥克隆（人）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442362841193795593",
+        "conversation_id": "2133077895182754124",
+        "created_at": "2026-12-16T05:52:55.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T06:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133077895182754124"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nailaocaijiao/…",
+              "end": 107,
+              "expanded_url": "https://twitter.com/Nailaocaijiao/status/2133051469691818421",
+              "start": 84,
+              "url": "https://t.co/RjDmMck1Ix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133077895182754124",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133051469691818421",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你认为什么在道德上是可接受的\n🟩堕胎\n🟩安乐死\n🟩同性恋\n🟩性别转换\n🟨色情制品\n🟩离婚\n🟩避孕药\n🟩婚前性行为\n🟧多元恋爱\n🟧赌博\n🟩死刑\n🟩动物实验\n🟩克隆（人） https://t.co/RjDmMck1Ix"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133079756208058453",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15429,
+          "following_count": 760,
+          "like_count": 97935,
+          "listed_count": 15,
+          "media_count": 907,
+          "tweet_count": 19201
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T05:38:10.000Z",
+        "description": "是非在己，毁誉由人，得失不论",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "riko.kusunoki.cc",
+                "end": 23,
+                "expanded_url": "http://riko.kusunoki.cc",
+                "start": 0,
+                "url": "https://t.co/K9Fu9bUB9r"
+              }
+            ]
+          }
+        },
+        "id": "1442362841193795593",
+        "is_identity_verified": false,
+        "location": "此心安处是吾乡",
+        "most_recent_tweet_id": "2133077895182754124",
+        "name": "楠理子",
+        "pinned_tweet_id": "2127344121308414136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442362841193795593/1787237632",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125891642439962624/H1zKq0Wi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8492,
+          "following_count": 1802,
+          "like_count": 121328,
+          "listed_count": 32,
+          "media_count": 5113,
+          "tweet_count": 66273
+        },
+        "url": "https://t.co/K9Fu9bUB9r",
+        "username": "kusunoki_riko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

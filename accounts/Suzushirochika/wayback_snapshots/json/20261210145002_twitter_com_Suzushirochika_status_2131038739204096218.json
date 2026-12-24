@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2130865148349014270",
+    "created_at": "2026-12-10T14:50:02.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T15:50:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131038739204096218"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2120088592836071424",
+          "start": 0,
+          "username": "chickenMax9918"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131038739204096218",
+    "in_reply_to_user_id": "2120088592836071424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130865148349014270",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chickenMax9918 给我尝尝你的腿子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2130865148349014270",
+        "created_at": "2026-12-10T14:50:02.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T15:50:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131038739204096218"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2120088592836071424",
+              "start": 0,
+              "username": "chickenMax9918"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131038739204096218",
+        "in_reply_to_user_id": "2120088592836071424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130865148349014270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chickenMax9918 给我尝尝你的腿子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120088592836071424",
+        "conversation_id": "2130865148349014270",
+        "created_at": "2026-12-10T03:20:15.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T04:20:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130865148349014270"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130865148349014270",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 87553,
+          "like_count": 1292,
+          "quote_count": 9,
+          "reply_count": 167,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "有谣言说我今天会被肯德基抓走油炸？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131038739204096218",
+        "name": "鈴白千夏",
+        "pinned_tweet_id": "2128432650721644862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15433,
+          "following_count": 761,
+          "like_count": 97470,
+          "listed_count": 14,
+          "media_count": 904,
+          "tweet_count": 19128
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T09:39:36.000Z",
+        "description": "简中 X 唯一一只靠自己下蛋交蓝V会员费的鸡\n\n本鸡不卖课、不带单、只找乐子",
+        "id": "2120088592836071424",
+        "is_identity_verified": false,
+        "location": "chicken farm",
+        "most_recent_tweet_id": "2131033636161913266",
+        "name": "鸡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120088592836071424/1795748648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130662941762715649/iLFCZNBE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 117,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 303
+        },
+        "url": "",
+        "username": "chickenMax9918",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

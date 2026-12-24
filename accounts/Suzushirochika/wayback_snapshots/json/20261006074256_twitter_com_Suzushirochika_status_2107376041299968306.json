@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107319762309259542",
+    "created_at": "2026-10-06T07:42:56.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T08:42:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107376041299968306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1879762525182459904",
+          "start": 0,
+          "username": "aeternuslie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107376041299968306",
+    "in_reply_to_user_id": "1879762525182459904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107319762309259542",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aeternuslie 俯瞰风景"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107319762309259542",
+        "created_at": "2026-10-06T07:42:56.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:42:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107376041299968306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1879762525182459904",
+              "start": 0,
+              "username": "aeternuslie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107376041299968306",
+        "in_reply_to_user_id": "1879762525182459904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107319762309259542",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aeternuslie 俯瞰风景"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1879762525182459904",
+        "conversation_id": "2107319762309259542",
+        "created_at": "2026-10-06T03:59:18.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107319762309259542"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107319762309259542",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 450,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跳楼是什么样的感觉？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107376041299968306",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15325,
+          "following_count": 756,
+          "like_count": 92622,
+          "listed_count": 14,
+          "media_count": 989,
+          "tweet_count": 18594
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T05:28:17.000Z",
+        "description": "这里是小泪呀～(・ω・)ノ 随便发发。\n可以找我提问互动呀！\nhttps://t.co/REMyLga0P1",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aeternuslie",
+                "end": 54,
+                "expanded_url": "https://ngl.link/aeternuslie",
+                "start": 31,
+                "url": "https://t.co/REMyLga0P1"
+              }
+            ]
+          }
+        },
+        "id": "1879762525182459904",
+        "is_identity_verified": false,
+        "location": "距離你5.2km",
+        "most_recent_tweet_id": "2107333779748450623",
+        "name": "Lie",
+        "pinned_tweet_id": "2084911447973470652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879762525182459904/1785697433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107152190825476096/weXYs5P8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1588,
+          "following_count": 42,
+          "like_count": 1125,
+          "listed_count": 1,
+          "media_count": 56,
+          "tweet_count": 713
+        },
+        "url": "",
+        "username": "aeternuslie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

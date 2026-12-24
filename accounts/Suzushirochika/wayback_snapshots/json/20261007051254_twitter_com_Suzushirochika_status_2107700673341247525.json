@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2107699312478372297",
+    "created_at": "2026-10-07T05:12:54.000Z",
+    "display_text_range": [
+      16,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T06:12:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107700673341247525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2102428749451210752",
+          "start": 0,
+          "username": "LovelyPiggy_21"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107700673341247525",
+    "in_reply_to_user_id": "2102428749451210752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107699312478372297",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LovelyPiggy_21 ₊⁺ ꒰১ 小天使請安 ໒꒱ྀི⁺₊"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21875,
+        "height": 1226,
+        "media_key": "13_2107699254785622016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107699254785622016/img/GnigjV05S-qfpeuo.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107699254785622016/vid/avc1/320x544/v46d6CBglj9u7XoN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107699254785622016/vid/avc1/480x816/j7WPjNnhhYamMgFU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107699254785622016/vid/avc1/720x1226/-h4XegKUDOnKUImh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107699254785622016/pl/Ef74sArQ2kgR0xSB.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2107699312478372297",
+        "created_at": "2026-10-07T05:12:54.000Z",
+        "display_text_range": [
+          16,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107700673341247525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2102428749451210752",
+              "start": 0,
+              "username": "LovelyPiggy_21"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107700673341247525",
+        "in_reply_to_user_id": "2102428749451210752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107699312478372297",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LovelyPiggy_21 ₊⁺ ꒰১ 小天使請安 ໒꒱ྀི⁺₊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107699254785622016"
+          ]
+        },
+        "author_id": "2102428749451210752",
+        "conversation_id": "2107699312478372297",
+        "created_at": "2026-10-07T05:07:29.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107699312478372297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Mv8aFdDAK",
+              "end": 29,
+              "expanded_url": "https://x.com/LovelyPiggy_21/status/2107699312478372297/video/1",
+              "media_key": "13_2107699254785622016",
+              "start": 6,
+              "url": "https://t.co/5Mv8aFdDAK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107699312478372297",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2107699254785622016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小猪🐖🐖🐖 https://t.co/5Mv8aFdDAK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107700673341247525",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15336,
+          "following_count": 757,
+          "like_count": 92844,
+          "listed_count": 14,
+          "media_count": 990,
+          "tweet_count": 18641
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T16:05:28.000Z",
+        "description": "小祝\n ͜ ◞ ୨୧ ◟ ͜ ◞ ꒰ ♡ ꒱ ◟ ͜ ◞ ୨୧ ◟ ͜\n不扩列 专心经营自己的糖式生活\n不喜欢的人直接拉黑。",
+        "id": "2102428749451210752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107699803727761632",
+        "name": "一纸小祝",
+        "pinned_tweet_id": "2105849338559857117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102428749451210752/1790174019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102429248179109888/4atdW1hV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 28,
+          "like_count": 148,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "LovelyPiggy_21",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

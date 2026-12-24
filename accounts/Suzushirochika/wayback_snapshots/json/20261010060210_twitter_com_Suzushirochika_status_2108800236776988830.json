@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1253292430792839174",
+    "conversation_id": "2108755900987052456",
+    "created_at": "2026-10-10T06:02:10.000Z",
+    "display_text_range": [
+      37,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T07:02:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108800236776988830"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1461728708935385088",
+          "start": 0,
+          "username": "Qbb7680"
+        },
+        {
+          "end": 22,
+          "id": "1745799972576968705",
+          "start": 9,
+          "username": "bubblepipe42"
+        },
+        {
+          "end": 36,
+          "id": "3390645554",
+          "start": 23,
+          "username": "YaoMengJiang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108800236776988830",
+    "in_reply_to_user_id": "1461728708935385088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108755900987052456",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qbb7680 @bubblepipe42 @YaoMengJiang 这里还是地球吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1253292430792839174",
+        "conversation_id": "2108755900987052456",
+        "created_at": "2026-10-10T06:02:10.000Z",
+        "display_text_range": [
+          37,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108800236776988830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1461728708935385088",
+              "start": 0,
+              "username": "Qbb7680"
+            },
+            {
+              "end": 22,
+              "id": "1745799972576968705",
+              "start": 9,
+              "username": "bubblepipe42"
+            },
+            {
+              "end": 36,
+              "id": "3390645554",
+              "start": 23,
+              "username": "YaoMengJiang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108800236776988830",
+        "in_reply_to_user_id": "1461728708935385088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108755900987052456",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qbb7680 @bubblepipe42 @YaoMengJiang 这里还是地球吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1461728708935385088",
+        "conversation_id": "2108755900987052456",
+        "created_at": "2026-10-10T03:06:00.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108755900987052456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 34,
+              "id": "1745799972576968705",
+              "start": 21,
+              "username": "bubblepipe42"
+            },
+            {
+              "end": 62,
+              "id": "3390645554",
+              "start": 49,
+              "username": "YaoMengJiang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108755900987052456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 34,
+                "id": "1745799972576968705",
+                "start": 21,
+                "username": "bubblepipe42"
+              },
+              {
+                "end": 62,
+                "id": "3390645554",
+                "start": 49,
+                "username": "YaoMengJiang"
+              }
+            ]
+          },
+          "text": "今天做了一个非常好玩的梦。\n\n一开始梦见 @bubblepipe42 早上出门了，然后气波波就跑去@YaoMengJiang 家看小猫。\n\n结果到了之后发现妖梦不在家，但是刚好有一只猫猫生了小宝宝。\n\n就在这时，突然来了一只老鼠，一个飞踢就把刚生完小宝宝的猫妈妈踢飞了。\n\n然后猫妈妈就跑去追那只老鼠了，只留下了一只小宝宝猫在气波波手里。\n\n小宝宝猫一直到处乱爬，又担心它被其他猫咬死，所以只好一直小心翼翼地捧在手里。\n\n就这样捧了好久，终于等到妖梦回来，把小宝宝猫交给妖梦之后就先回家了。\n\n结果回家没多久，代糖说她去妖梦家看小宝宝猫了，于是气波波又去了妖梦家。\n\n结果发现妖梦家突然来了好多好多人，说是在开什么发明者大会。\n\n然后就有一个发明家跑过来推销他的发明。\n\n他发明了一种很神奇的淀粉，可以在不同的温度下变成不同的形态，比如粉末、米粒，甚至意大利面的形状。\n\n于是气波波就问他：\n\n「那这个淀粉要怎么煮熟呢？」\n\n发明家：「只要加热就可以了！」\n\n气波波：「那要怎么让它变成不同的形状呢？」\n\n发明家：「只要按下机器上的按钮，就可以调到对应的温度，淀粉就会变成对应的形态！」\n\n气波波想了想，又问：\n\n「那煮熟的时候温度不会发生变化吗？」\n\n然后那个发明家就自闭了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 891,
+          "like_count": 15,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天做了一个非常好玩的梦。\n\n一开始梦见 @bubblepipe42 早上出门了，然后气波波就跑去@YaoMengJiang 家看小猫。\n\n结果到了之后发现妖梦不在家，但是刚好有一只猫猫生了小宝宝。\n\n就在这时，突然来了一只老鼠，一个飞踢就把刚生完小宝宝的猫妈妈踢飞了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108800236776988830",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15333,
+          "following_count": 759,
+          "like_count": 93193,
+          "listed_count": 14,
+          "media_count": 993,
+          "tweet_count": 18716
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-19T16:11:06.000Z",
+        "description": "poly, pan, the Red, the Wandering, the Northwind/这不是你的错，也不是我们的问题，但是我们需要一些关于小猫的问题/给荒诞留一个位置，然后去吃一顿有黑胡椒、芝士和蜂蜜的水果火腿/不要再守着一个马桶度过余生/🥰喵粒子柚子代糖水水tedharuhi",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "maj-wind.qbb.moe",
+                "end": 23,
+                "expanded_url": "http://maj-wind.qbb.moe",
+                "start": 0,
+                "url": "https://t.co/ooAlNHeUoN"
+              }
+            ]
+          }
+        },
+        "id": "1461728708935385088",
+        "is_identity_verified": false,
+        "location": "休息日欢迎请我打日麻",
+        "most_recent_tweet_id": "2108755900987052456",
+        "name": "是气波波nya～",
+        "pinned_tweet_id": "2075846918308254166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1461728708935385088/1707993182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997841678657597440/MtDkFV17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15654,
+          "following_count": 1247,
+          "like_count": 124136,
+          "listed_count": 40,
+          "media_count": 1301,
+          "tweet_count": 8661
+        },
+        "url": "https://t.co/ooAlNHeUoN",
+        "username": "Qbb7680",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-12T13:29:34.000Z",
+        "description": "代糖空泡一世，气波波的猫，haruhi的猪，快手的外包，喵粒子的不知道什么，柚子的情敌，水宝的前室友，拖鞋的饲主。",
+        "id": "1745799972576968705",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108760353723338773",
+        "name": "全shanghai最权威aspd咨询",
+        "pinned_tweet_id": "2020023264811315232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745799972576968705/1780998257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070894276805042176/4HZi8qRP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2080,
+          "following_count": 967,
+          "like_count": 11077,
+          "listed_count": 5,
+          "media_count": 407,
+          "tweet_count": 3485
+        },
+        "url": "",
+        "username": "bubblepipe42",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-08-30T08:17:43.000Z",
+        "description": "坐标南昌丨JK控丨猫娘丨喜欢好吃的及打游戏欢迎扩列丨欢迎来找我玩丨随缘更新丨喜欢请关注我丨💕 @Iridescenc3704 @felysestea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 47,
+                "username": "Iridescenc3704"
+              },
+              {
+                "end": 74,
+                "start": 63,
+                "username": "felysestea"
+              }
+            ]
+          }
+        },
+        "id": "3390645554",
+        "is_identity_verified": false,
+        "location": "江西南昌",
+        "most_recent_tweet_id": "2108763880893952246",
+        "name": "妖梦酱",
+        "pinned_tweet_id": "2096809822440288670",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3390645554/1791250724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1739315955761864705/vA5EMf7y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15690,
+          "following_count": 981,
+          "like_count": 9330,
+          "listed_count": 52,
+          "media_count": 1400,
+          "tweet_count": 7811
+        },
+        "url": "",
+        "username": "YaoMengJiang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
